@@ -1,0 +1,33 @@
+{
+  "name": "GrahamVR/Admin Panel UI",
+  "dir": "GrahamVR_Admin Panel UI",
+  "out": "Assets/Shader/GrahamVR_Admin Panel UI.shader",
+  "tags": "\"IgnoreProjector\"=\"True\" \"Queue\"=\"Transparent+100\" \"RenderType\"=\"Transparent\" \"PreviewType\"=\"Plane\"",
+  "passes": [
+    {
+      "prefix": "AdminUI",
+      "state": "Blend SrcAlpha OneMinusSrcAlpha\n\t\t\tZWrite [_ZWrite]\n\t\t\tZTest [_ZTest]\n\t\t\tCull [_Cull]",
+      "vertex": "blob_0_2_vertex.hlsl",
+      "fragment": "blob_0_2_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "COLOR",
+        "2": "TEXCOORD0",
+        "3": "TEXCOORD1"
+      },
+      "textures": [
+        "_MainTex",
+        "_LogoTex"
+      ],
+      "patches": {
+        "vertex": [
+          [
+            "\\b_TextWeight\\.y\\b",
+            "_Time.y"
+          ]
+        ]
+      }
+    }
+  ]
+}

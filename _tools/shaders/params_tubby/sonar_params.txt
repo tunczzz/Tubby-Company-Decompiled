@@ -1,0 +1,11 @@
+cbuffer VS size=208
+  @0     _WorldSpaceCameraPos  float3
+  @16    unity_ObjectToWorld  float4x4
+  @80    unity_WorldToObject  float4x4
+  @144   unity_MatrixVP  float4x4
+cbuffer PS size=44
+  @0     _Time  float4
+  @16    _Color  float4
+  @32    _Fade  float
+  @36    _Fill  float
+  @40    _RimPower  float

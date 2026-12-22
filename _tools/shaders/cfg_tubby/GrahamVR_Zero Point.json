@@ -1,0 +1,28 @@
+{
+  "name": "GrahamVR/Zero Point",
+  "dir": "GrahamVR_Zero Point",
+  "out": "Assets/Shader/GrahamVR_Zero Point.shader",
+  "tags": "\"Queue\"=\"Transparent+10\" \"RenderType\"=\"Transparent\" \"IgnoreProjector\"=\"True\"",
+  "passes": [
+    {
+      "pass_name": "DEPTH_PRIME",
+      "prefix": "ZeroPointDepth",
+      "vertex": "blob_0_2_vertex.hlsl",
+      "fragment": "blob_0_2_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {"0": "POSITION", "1": "NORMAL"},
+      "textures": [],
+      "state": "Blend One Zero\n\t\t\tColorMask 0\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Back"
+    },
+    {
+      "pass_name": "FORWARD",
+      "prefix": "ZeroPoint",
+      "vertex": "blob_0_6_vertex.hlsl",
+      "fragment": "blob_0_6_fragment.hlsl",
+      "params": "_tools/shaders/params_tubby/zeropoint_fwd_params.txt",
+      "inputs": {"0": "POSITION", "1": "NORMAL", "2": "TEXCOORD0"},
+      "textures": [],
+      "state": "Blend SrcAlpha OneMinusSrcAlpha\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Back"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "GrahamVR/ScreenFade",
+  "dir": "GrahamVR_ScreenFade",
+  "out": "Assets/Shader/GrahamVR_ScreenFade.shader",
+  "tags": "\"Queue\"=\"Overlay+500\" \"IgnoreProjector\"=\"True\" \"RenderType\"=\"Transparent\"",
+  "passes": [
+    {
+      "prefix": "ScreenFade",
+      "vertex": "blob_0_4_vertex.hlsl",
+      "fragment": "blob_0_4_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION"
+      },
+      "textures": {},
+      "state": "Blend SrcAlpha OneMinusSrcAlpha\n\t\t\tZWrite Off\n\t\t\tZTest Always\n\t\t\tCull Off",
+      "patches": {
+        "vertex": [
+          [
+            "\\b_Color\\[(\\d+)\\]",
+            "transpose(unity_ObjectToWorld)[\\1]"
+          ]
+        ]
+      }
+    }
+  ]
+}

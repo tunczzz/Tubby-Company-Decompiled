@@ -1,0 +1,17 @@
+{
+  "name": "GrahamVR/Smoke Particle",
+  "dir": "GrahamVR_Smoke Particle",
+  "out": "Assets/Shader/GrahamVR_Smoke Particle.shader",
+  "tags": "\"Queue\"=\"Transparent\" \"RenderType\"=\"Transparent\" \"IgnoreProjector\"=\"True\" \"PreviewType\"=\"Plane\"",
+  "passes": [
+    {
+      "prefix": "SmokeParticle",
+      "vertex": "blob_0_2_vertex.hlsl",
+      "fragment": "blob_0_2_fragment.hlsl",
+      "params": "_tools/shaders/params_tubby/smoke_params.txt",
+      "inputs": {"0": "POSITION", "1": "COLOR", "2": "TEXCOORD0"},
+      "textures": ["_MainTex"],
+      "state": "Blend One OneMinusSrcAlpha\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Off"
+    }
+  ]
+}

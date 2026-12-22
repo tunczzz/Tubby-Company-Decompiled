@@ -1,0 +1,2 @@
+Assets/Scripts/Assembly-CSharp/GrahamVR/GrahamVRGoreStrings.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/GrahamVRGoreFX.cs

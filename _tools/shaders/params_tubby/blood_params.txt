@@ -1,0 +1,19 @@
+cbuffer VS size=268
+  @0     unity_SHAr  float4
+  @16    unity_SHAg  float4
+  @32    unity_SHAb  float4
+  @48    unity_ObjectToWorld  float4x4
+  @112   unity_WorldToObject  float4x4
+  @176   unity_MatrixVP  float4x4
+  @240   _GlobalVolumeMin  float3
+  @256   _GlobalVolumeInvSize  float3
+cbuffer PS size=336
+  @0     _WorldSpaceCameraPos  float3
+  @16    _WorldSpaceLightPos0  float4
+  @32    _LightColor0  float4
+  @48    _Bright  float
+  @52    _MinLight  float
+  @56    _EyeGlint  float
+  @60    _Roughness  float
+  @64    _Run  float
+  @80    _SoakP  float4[16]

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5a1f07dc5afe854f9f12a4194aca3fb, type: 3}
+  m_Name: Android
+  m_EditorClassIdentifier:
+  features:
+  - {fileID: 11400000, guid: 62db803e0d798a340b04f8bed9b92f22, type: 2}
+  - {fileID: 11400000, guid: 41b2f7fa2cb3f874ab94b450e8546084, type: 2}
+  - {fileID: 11400000, guid: 556c268db5de48348b812ddbdf3a80ed, type: 2}
+  - {fileID: 11400000, guid: b1585000825bc69468a0e2e8571fa48d, type: 2}
+  - {fileID: 11400000, guid: a656d42641565d64d98bfea6dd705c18, type: 2}
+  - {fileID: 11400000, guid: b065cd8a2b9aa7f4e8bf1e0447ddda7c, type: 2}
+  - {fileID: 11400000, guid: e01d02b55c431a44f9ab8977140c2a4b, type: 2}
+  - {fileID: 11400000, guid: 8a9539104c9cc4444b33f9f5e23cc82b, type: 2}
+  - {fileID: 11400000, guid: d422666ca154b6e4898253f57033d9c2, type: 2}
+  - {fileID: 11400000, guid: 6a66554283c48c14ab98d8736ef9a09a, type: 2}
+  - {fileID: 11400000, guid: 94d74aae3bfa3ce4fa4255649a574c85, type: 2}
+  - {fileID: 11400000, guid: def041bae6ed09d4f96367755158cdc7, type: 2}
+  - {fileID: 11400000, guid: d756377633e944f4abeae5e805303f5a, type: 2}
+  - {fileID: 11400000, guid: 1e1f4543e40a3d6439f54d610e71d3f3, type: 2}
+  - {fileID: 11400000, guid: 6f3835d99d5f9784b9ef13eb71536930, type: 2}
+  - {fileID: 11400000, guid: e6e7b8f41ecb6c747a722d6f75670433, type: 2}
+  - {fileID: 11400000, guid: 472834b351ae15d49971c2b8aae65b45, type: 2}
+  - {fileID: 11400000, guid: 7e280ea52029d474a80b56a91b58a45c, type: 2}
+  - {fileID: 11400000, guid: 219c566b0f314bd46b73237dc7a06bf2, type: 2}
+  - {fileID: 11400000, guid: d1cf21bc4f4f5a541add94377dc12e1b, type: 2}
+  - {fileID: 11400000, guid: b799f47e323efe94781db522ccb01b3a, type: 2}
+  - {fileID: 11400000, guid: a00bffd67303e7849bbc397ab58c6925, type: 2}
+  - {fileID: 11400000, guid: a0f1b1342165f3548a15a823108b504b, type: 2}
+  - {fileID: 11400000, guid: be0e7f3345023594989cc04ef98748d2, type: 2}
+  - {fileID: 11400000, guid: aacaf993460b00b4e9805ff80752f64d, type: 2}
+  - {fileID: 11400000, guid: 01a380e18c27470429a5f54002943ef4, type: 2}
+  - {fileID: 11400000, guid: 77aff28f8cbb9404680ce20eead060b5, type: 2}
+  customLoaderName:
+  m_renderMode: 0
+  m_latencyOptimization: 0
+  m_autoColorSubmissionMode: 1
+  m_colorSubmissionModes:
+    m_List: 00000000
+  m_depthSubmissionMode: 0
+  m_spacewarpMotionVectorTextureFormat: 0
+  m_optimizeBufferDiscards: 0
+  m_symmetricProjection: 0
+  m_foveatedRenderingApi: 0

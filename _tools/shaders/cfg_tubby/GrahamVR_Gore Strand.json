@@ -1,0 +1,47 @@
+{
+  "name": "GrahamVR/Gore Strand",
+  "dir": "GrahamVR_Gore Strand",
+  "out": "Assets/Shader/GrahamVR_Gore Strand.shader",
+  "tags": "\"Queue\"=\"Geometry+20\" \"RenderType\"=\"Opaque\"",
+  "passes": [
+    {
+      "prefix": "GoreStrand",
+      "vertex": "blob_0_4_vertex.hlsl",
+      "fragment": "blob_0_4_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL",
+        "2": "COLOR",
+        "3": "TEXCOORD0"
+      },
+      "textures": {
+        "t0": "_GoreNoiseTex",
+        "t2": "_Volume0",
+        "t3": "_Volume1",
+        "t4": "_Volume2"
+      },
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend One Zero\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Back",
+      "patches": {
+        "vertex": [
+          [
+            "\\b_LightColor0\\[(\\d+)\\]",
+            "transpose(unity_WorldToObject)[\\1]"
+          ],
+          [
+            "\\bunity_CameraProjection\\b",
+            "unity_SHAb"
+          ],
+          [
+            "\\b_ScreenParams\\b",
+            "unity_SHAg"
+          ],
+          [
+            "\\b_WorldSpaceCameraPos\\b",
+            "unity_SHAr"
+          ]
+        ]
+      }
+    }
+  ]
+}

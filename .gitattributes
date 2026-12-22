@@ -1,0 +1,8 @@
+# Backend ids are replaced with REDACTED on commit by a local-only git filter.
+*.asset filter=redactids
+*.unity filter=redactids
+*.prefab filter=redactids
+*.json filter=redactids
+*.c filter=redactids
+*.cs filter=redactids
+*.md filter=redactids

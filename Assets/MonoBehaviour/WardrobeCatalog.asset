@@ -1,0 +1,245 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d24f7dfc51eade4f2ced383253d4a60, type: 3}
+  m_Name: WardrobeCatalog
+  m_EditorClassIdentifier:
+  items:
+  - id: Tubby
+    slot: Character
+    displayName: Tubby
+    picture: {fileID: 21300000, guid: ec138514d650d624b865d476fc8fa262, type: 2}
+    free: 1
+  - id: Stella
+    slot: Character
+    displayName: Stella
+    picture: {fileID: 21300000, guid: 8a0e91f96e8797748a4afc6733108846, type: 2}
+    free: 0
+  - id: TubbyHat
+    slot: Head
+    displayName: Tubby Hat
+    picture: {fileID: 21300000, guid: d42e97e3e9884ab4c868f8376fc863be, type: 2}
+    free: 0
+  - id: Beanie
+    slot: Head
+    displayName: Beanie
+    picture: {fileID: 21300000, guid: 1be8bea9decf6a74daa0f8689b4b34c8, type: 2}
+    free: 0
+  - id: VIPHat
+    slot: Head
+    displayName: VIPHat
+    picture: {fileID: 21300000, guid: 6bf659811740822478c9457ea95ed26e, type: 2}
+    free: 0
+  - id: Helm
+    slot: Head
+    displayName: Helm
+    picture: {fileID: 21300000, guid: 1ed62ba0172ebda4aa7798c187fafed5, type: 2}
+    free: 0
+  - id: SnowManBundle
+    slot: Head
+    displayName: Snow Man Bundle
+    picture: {fileID: 21300000, guid: 0c5b99a78489ddb49824933cbbf7e4b3, type: 2}
+    free: 0
+  - id: SantaHat
+    slot: Head
+    displayName: Santa Hat
+    picture: {fileID: 21300000, guid: f9c930ebd4043cc4eb85d61596a2cfb7, type: 2}
+    free: 0
+  - id: TinkyWinky
+    slot: Head
+    displayName: Tinky Winky Antenna
+    picture: {fileID: 21300000, guid: 869cbfe7ec5776347961eded7b5789b9, type: 2}
+    free: 0
+  - id: Dipsy
+    slot: Head
+    displayName: Dipsy Antenna
+    picture: {fileID: 21300000, guid: 4abfca50226fe014a8bf44f7b47e2253, type: 2}
+    free: 0
+  - id: LaaLaa
+    slot: Head
+    displayName: LaaLaa Antenna
+    picture: {fileID: 21300000, guid: 239c0ac75fde8fd45bf0a08a39d976f2, type: 2}
+    free: 0
+  - id: Po
+    slot: Head
+    displayName: Po Antenna
+    picture: {fileID: 21300000, guid: 948f64a118c5a35428d817ce325a3600, type: 2}
+    free: 0
+  - id: Shirt
+    slot: Body
+    displayName: Shirt
+    picture: {fileID: 21300000, guid: 777f7959f9905c8489480ec5414cdb33, type: 2}
+    free: 0
+  - id: Belt
+    slot: Body
+    displayName: Belt
+    picture: {fileID: 21300000, guid: 6543ad2bffabcca498e6e750e3e0ae63, type: 2}
+    free: 0
+  - id: VIPSuit
+    slot: Body
+    displayName: VIPSuit
+    picture: {fileID: 21300000, guid: 55f333951df030641836a57868c8ec33, type: 2}
+    free: 0
+  - id: Vest
+    slot: Body
+    displayName: Vest
+    picture: {fileID: 21300000, guid: 404ce656bd34763458076df8aa38e207, type: 2}
+    free: 0
+  - id: SantaSuit
+    slot: Body
+    displayName: Santa Suit
+    picture: {fileID: 21300000, guid: bd63a0f045f72a649a13a09de5218e71, type: 2}
+    free: 0
+  - id: Graham
+    slot: Skin
+    displayName: Graham
+    picture: {fileID: 21300000, guid: d265957671776da42b51866db676f7d6, type: 2}
+    free: 1
+  - id: Crimson Virus
+    slot: Skin
+    displayName: Crimson Virus
+    picture: {fileID: 21300000, guid: 3da3ac7679fd53748900d729b8a1d0ac, type: 2}
+    free: 0
+  - id: Cyber Glitch
+    slot: Skin
+    displayName: Cyber Glitch
+    picture: {fileID: 21300000, guid: e55cb15ab5bdb8247a81c8382f967cc9, type: 2}
+    free: 0
+  - id: Frostbite
+    slot: Skin
+    displayName: Frostbite
+    picture: {fileID: 21300000, guid: e92b4025cc554b246b2480ace22bae25, type: 2}
+    free: 0
+  - id: Golden Decay
+    slot: Skin
+    displayName: Golden Decay
+    picture: {fileID: 21300000, guid: 7a9acd656c01c724ea8bfd4ce063aa98, type: 2}
+    free: 0
+  - id: ICE_SKIN
+    slot: Skin
+    displayName: Ice Skin
+    picture: {fileID: 21300000, guid: 541b62ab3d0174e4a93f1d833de73ddb, type: 2}
+    free: 0
+  - id: Nebula
+    slot: Skin
+    displayName: Nebula
+    picture: {fileID: 21300000, guid: 8e5403a3b7459754fb55e7d8deeaa666, type: 2}
+    free: 0
+  - id: New Year
+    slot: Skin
+    displayName: New Year
+    picture: {fileID: 21300000, guid: c18dcafe333d98647b474973b852d64b, type: 2}
+    free: 0
+  - id: Shadow Plague
+    slot: Skin
+    displayName: Shadow Plague
+    picture: {fileID: 21300000, guid: 9e53711506398e442b579e35e6f2d2cd, type: 2}
+    free: 0
+  - id: Toxic Meltdown
+    slot: Skin
+    displayName: Toxic Meltdown
+    picture: {fileID: 21300000, guid: 1ff28128da5c3784abf31db8e4ce9851, type: 2}
+    free: 0
+  - id: VIP_SKIN
+    slot: Skin
+    displayName: VIP Skin
+    picture: {fileID: 21300000, guid: eaa5a30a687198c45a29abc336975d5d, type: 2}
+    free: 0
+  - id: Void Walker
+    slot: Skin
+    displayName: Void Walker
+    picture: {fileID: 21300000, guid: 4f15dedd2428ba94caf0851f2e539443, type: 2}
+    free: 0
+  - id: XMAS_SKIN
+    slot: Skin
+    displayName: Xmas Skin
+    picture: {fileID: 21300000, guid: f69f483eb2ca1fe49b68cb8fd685ff66, type: 2}
+    free: 0
+  - id: Frozen Glaze
+    slot: Skin
+    displayName: Frozen Glaze
+    picture: {fileID: 21300000, guid: 863f87c41ad0dff42a0e4960d6c043c3, type: 2}
+    free: 0
+  - id: Frozen Frosted
+    slot: Skin
+    displayName: Frozen Frosted
+    picture: {fileID: 21300000, guid: 1666910ca530bd941b70dd43828ca18c, type: 2}
+    free: 0
+  - id: Frozen Crystal
+    slot: Skin
+    displayName: Frozen Crystal
+    picture: {fileID: 21300000, guid: e5f05341f00356e4e86a099d985b2a12, type: 2}
+    free: 0
+  - id: Frozen Blue
+    slot: Skin
+    displayName: Frozen Blue
+    picture: {fileID: 21300000, guid: 7b9161f16fc6776499fa08cdd82b2ed5, type: 2}
+    free: 0
+  - id: Frozen Green
+    slot: Skin
+    displayName: Frozen Green
+    picture: {fileID: 21300000, guid: 1c2983418db52514b927fab583fee154, type: 2}
+    free: 0
+  - id: Frozen Gold
+    slot: Skin
+    displayName: Frozen Gold
+    picture: {fileID: 21300000, guid: e229ba0e8093a9047a584ff3c4df3712, type: 2}
+    free: 0
+  - id: Frozen Red
+    slot: Skin
+    displayName: Frozen Red
+    picture: {fileID: 21300000, guid: 2a9f82c9288f7f4498367580303afce5, type: 2}
+    free: 0
+  - id: GALAXY_EYE
+    slot: Eye
+    displayName: Galaxy Eye
+    picture: {fileID: 21300000, guid: 9f991b52d1e604b49903a1e225418625, type: 2}
+    free: 0
+  - id: ICE_EYE
+    slot: Eye
+    displayName: Ice Eye
+    picture: {fileID: 21300000, guid: 7d7a6a57ceba1554b868c1ea311e550f, type: 2}
+    free: 0
+  - id: Normal_EYE
+    slot: Eye
+    displayName: Normal Eye
+    picture: {fileID: 21300000, guid: d453352f352dda5428a36c6169a2556e, type: 2}
+    free: 1
+  - id: RED_EYE
+    slot: Eye
+    displayName: Red Eye
+    picture: {fileID: 21300000, guid: 5b7f11e6b6d74ce498b02c605c6b8b82, type: 2}
+    free: 0
+  - id: RED_EYE 1
+    slot: Eye
+    displayName: Red Eye 1
+    picture: {fileID: 21300000, guid: 60a5a93cea77e1940b93c066ad063b6a, type: 2}
+    free: 0
+  - id: VIP_EYE
+    slot: Eye
+    displayName: VIP Eye
+    picture: {fileID: 21300000, guid: 1837c89a6259cc1428344be89377ad4f, type: 2}
+    free: 0
+  - id: Briefcase
+    slot: LeftHand
+    displayName: Briefcase
+    picture: {fileID: 21300000, guid: 02139c514fe22ff42b68131d7a031d04, type: 2}
+    free: 0
+  - id: CandyCane
+    slot: RightHand
+    displayName: Candy Cane
+    picture: {fileID: 21300000, guid: dee32e3c02b4c4546ba032b5e4423bd4, type: 2}
+    free: 0
+  - id: MerryMinty
+    slot: RightHand
+    displayName: Merry Minty
+    picture: {fileID: 21300000, guid: b4a40bd83dc78994799f8cff8b4be338, type: 2}
+    free: 0

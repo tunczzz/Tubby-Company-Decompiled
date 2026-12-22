@@ -1,0 +1,56 @@
+{
+  "name": "GrahamVR/Gore Blood Field",
+  "dir": "GrahamVR_Gore Blood Field",
+  "out": "Assets/Shader/GrahamVR_Gore Blood Field.shader",
+  "tags": "\"Queue\"=\"Transparent-10\" \"IgnoreProjector\"=\"True\" \"RenderType\"=\"Transparent\"",
+  "passes": [
+    {
+      "prefix": "GoreBloodField",
+      "vertex": "blob_0_2_vertex.hlsl",
+      "fragment": "blob_0_2_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "TEXCOORD0"
+      },
+      "textures": {
+        "t0": "_GoreNoiseTex",
+        "t1": "_MainTex",
+        "t2": "unity_SpecCube0"
+      },
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend SrcAlpha OneMinusSrcAlpha\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Off\n\t\t\tOffset -1, -1",
+      "patches": {
+        "vertex": [
+          [
+            "\\b_WorldSpaceLightPos0\\b",
+            "unity_SHAr"
+          ],
+          [
+            "\\b_WorldSpaceCameraPos\\b",
+            "_WorldSpaceLightPos0"
+          ],
+          [
+            "\\bunity_SpecCube0_HDR\\b",
+            "unity_SHAg"
+          ],
+          [
+            "dot\\(_LightColor0, ",
+            "dot(unity_SHAb, "
+          ],
+          [
+            "\\b_Thin\\b",
+            "unity_SHBr"
+          ],
+          [
+            "\\b_Deep\\b",
+            "unity_SHBg"
+          ],
+          [
+            "\\b_Fade\\b",
+            "unity_SHBb"
+          ]
+        ]
+      }
+    }
+  ]
+}

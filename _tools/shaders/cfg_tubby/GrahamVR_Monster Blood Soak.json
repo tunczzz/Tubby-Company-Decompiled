@@ -1,0 +1,21 @@
+{
+  "name": "GrahamVR/Monster Blood Soak",
+  "dir": "GrahamVR_Monster Blood Soak",
+  "out": "Assets/Shader/GrahamVR_Monster Blood Soak.shader",
+  "tags": "\"Queue\"=\"Geometry+30\" \"RenderType\"=\"Transparent\" \"IgnoreProjector\"=\"True\"",
+  "passes": [
+    {
+      "prefix": "BloodSoak",
+      "params": "_tools/shaders/params_tubby/blood_params.txt",
+      "inputs": {"0": "POSITION", "1": "NORMAL", "2": "TEXCOORD0"},
+      "pragmas": ["#pragma multi_compile _ BAKERY_COMPRESSED_VOLUME"],
+      "state": "Blend SrcAlpha OneMinusSrcAlpha\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Back\n\t\t\tOffset -1, -1",
+      "variants": [
+        {"if": "defined(BAKERY_COMPRESSED_VOLUME)", "vertex": "blob_0_6_vertex.hlsl", "fragment": "blob_0_6_fragment.hlsl",
+         "textures": {"t0": "_GoreNoiseTex", "t2": "_Volume0", "t3": "_Volume1", "t4": "_Volume2", "t5": "_Volume3"}},
+        {"vertex": "blob_0_4_vertex.hlsl", "fragment": "blob_0_4_fragment.hlsl",
+         "textures": {"t0": "_GoreNoiseTex", "t2": "_Volume0", "t3": "_Volume1", "t4": "_Volume2"}}
+      ]
+    }
+  ]
+}

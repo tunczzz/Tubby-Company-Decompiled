@@ -1,0 +1,5 @@
+Assets/Scripts/Assembly-CSharp/GrahamVR/GrahamVRGoreBlood.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/GrahamVRSelfGore.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Quests/GrahamVRQuests.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/GrahamVRGoreProp.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/GrahamVRGoreIntestine.cs

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Graham Nametag
+  m_Shader: {fileID: 4800000, guid: b12b7243f2b257a47a793a777c520711, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BorderWidth: 0.004
+      _GlowSize: 0.04
+      _Radius: 0.06
+      _Scanlines: 0.12
+      _Sheen: 0.18
+    m_Colors:
+      _Border: {r: 1, g: 1, b: 1, a: 0.12}
+      _FillBottom: {r: 0.05, g: 0.055, b: 0.07, a: 0.94}
+      _FillTop: {r: 0.085, g: 0.095, b: 0.115, a: 0.94}
+      _Glow: {r: 0.16499996, g: 0.8399999, b: 0.92, a: 0.55}
+      _Rect: {r: 0.6, g: 0.2, b: 0.05, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

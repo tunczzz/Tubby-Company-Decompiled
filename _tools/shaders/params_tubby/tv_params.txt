@@ -1,0 +1,12 @@
+cbuffer VS size=144
+  @0     unity_ObjectToWorld  float4x4
+  @64    unity_MatrixVP  float4x4
+  @128   _MainTex_ST  float4
+cbuffer PS size=40
+  @0     _Time  float4
+  @16    _Static  float
+  @20    _Brightness  float
+  @24    _Scanlines  float
+  @28    _ScanStrength  float
+  @32    _Fringe  float
+  @36    _Vignette  float

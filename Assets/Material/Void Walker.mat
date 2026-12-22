@@ -1,0 +1,246 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Void Walker
+  m_Shader: {fileID: 4800000, guid: ec93abea33024344e8e89eb40b801e1b, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - BAKERY_SHNONLINEAR
+  - BAKERY_VOLUME
+  - CORRUPTION_ON
+  - _EMISSION
+  - _NORMALMAP
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: a80f7b1926d908d4b812d04d9ca5906e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _ColorMap:
+        m_Texture: {fileID: 2800000, guid: 375591a0e01b5334f8cbf2c41f080f82, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Cubemap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DeadOverlay:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _IceCracksTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _IceNormalTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: 26c89d4a669298e448ef9ad49de2efa9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _NYClearMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Volume0:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Volume1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Volume2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _VolumeMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BAKERY_2SIDED: 2
+      _BAKERY_2SIDEDON: 0
+      _BAKERY_BICUBIC: 0
+      _BAKERY_LMSPEC: 0
+      _BAKERY_LMSPECOCCLUSION: 0
+      _BAKERY_MONOSH: 0
+      _BAKERY_PROBESHNONLINEAR: 0
+      _BAKERY_RNM: 0
+      _BAKERY_SH: 0
+      _BAKERY_SHNONLINEAR: 1
+      _BAKERY_VERTEXLM: 0
+      _BAKERY_VERTEXLMDIR: 0
+      _BAKERY_VERTEXLMMASK: 0
+      _BAKERY_VERTEXLMSH: 0
+      _BAKERY_VOLROTATION: 0
+      _BAKERY_VOLUME: 1
+      _BumpScale: 1
+      _ColorMapStrength: 1
+      _CorruptionAmount: 0.485
+      _CorruptionBlackStrength: 1
+      _CorruptionEdgeWidth: 0.05
+      _CorruptionOn: 1
+      _CorruptionRedStrength: 0.55
+      _CubeAmount: 1
+      _CubeExposure: 0
+      _CubePlayerTint: 0.5
+      _CubeReflOn: 0
+      _CubeSmoothness: 0.5
+      _Cutoff: 0.5
+      _DeadAmount: 1
+      _DetailNormalMapScale: 1
+      _DstBlend: 0
+      _FresnelPower: 3
+      _FresnelRGB: 0
+      _FrozenOn: 0
+      _GlossMapScale: 1
+      _Glossiness: 0.5
+      _GlossyReflections: 1
+      _IceAmount: 1
+      _IceBaseBright: 0.2
+      _IceClarity: 0.35
+      _IceCracksBlur: 2
+      _IceCracksBright: 1
+      _IceCracksDeep: 8
+      _IceCracksDepth: 0.06
+      _IceCracksScale: 5
+      _IceCracksSurface: 6
+      _IceFresnelPower: 3
+      _IceFrostAmount: 0
+      _IceFrostScale: 7
+      _IceGlow: 0.3
+      _IceNormalStrength: 1
+      _IceSamples: 16
+      _IceSmoothness: 0.95
+      _IceSparkle: 0.1
+      _Metallic: 0
+      _Mode: 0
+      _NYBaseGlow: 0.5
+      _NYBurstBrightness: 2.5
+      _NYBurstScale: 9
+      _NYBurstSpeed: 0.45
+      _NYFurDetail: 0.35
+      _NYPlayerTint: 0
+      _NYSparkleAmount: 0.14
+      _NYSparkleBrightness: 2.5
+      _NYSparkleDensity: 70
+      _NearFadeEnd: 0.04
+      _NearFadeOff: 0
+      _NearFadeStart: 0.12
+      _NebulaAmount: 1
+      _NebulaBrightness: 1
+      _NebulaDrift: 0.02
+      _NebulaFurDetail: 0.35
+      _NebulaOn: 0
+      _NebulaRimPower: 3
+      _NebulaScale: 6
+      _NebulaTint: 0.35
+      _NewYearOn: 0
+      _OcclusionStrength: 1
+      _Parallax: 0.02
+      _RGBSpeed: 1
+      _SmoothnessTextureChannel: 0
+      _SnowAmount: 0.7
+      _SnowFlakes: 1.4
+      _SnowGlint: 0.6
+      _SnowGlow: 0.5
+      _SnowNoise: 0.9
+      _SnowOn: 0
+      _SnowScale: 6
+      _SnowSpeed: 0.7
+      _SpecularHighlights: 1
+      _SrcBlend: 1
+      _StarBrightness: 3
+      _StarDensity: 170
+      _Twinkle: 2
+      _UVSec: 0
+      _XmasLightAmount: 0.3
+      _XmasLightBright: 3.5
+      _XmasLightSize: 0.28
+      _XmasOn: 0
+      _XmasShine: 0.75
+      _XmasStripes: 9
+      _XmasTwinkle: 1.2
+      _ZWrite: 1
+      _isDead: 0
+      _isRGB: 0
+    m_Colors:
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _CorruptionColor: {r: 0.6, g: 0, b: 1, a: 1}
+      _CorruptionDirection: {r: 1, g: 0, b: 0, a: 0}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _FresnelCol: {r: 1, g: 0.85, b: 0, a: 1}
+      _IceCracksTint: {r: 1, g: 1, b: 1, a: 1}
+      _IceFresnelCol: {r: 0.2, g: 0.3, b: 0.4, a: 1}
+      _IceFrostColor: {r: 0.88, g: 0.94, b: 1, a: 1}
+      _IceTint: {r: 0.32499996, g: 0.69, b: 1, a: 1}
+      _NYBase: {r: 0.008, g: 0.015, b: 0.06999998, a: 1}
+      _NYColorA: {r: 1, g: 0.96, b: 0.85, a: 1}
+      _NYColorB: {r: 1, g: 1, b: 1, a: 1}
+      _NYColorC: {r: 1, g: 0.9, b: 0.6, a: 1}
+      _NYColorD: {r: 0.85, g: 0.93, b: 1, a: 1}
+      _NYRim: {r: 0.1, g: 0.15, b: 0.45, a: 1}
+      _NYSparkle: {r: 1, g: 0.97, b: 0.88, a: 1}
+      _NebulaA: {r: 0.55, g: 0.12, b: 0.9, a: 1}
+      _NebulaB: {r: 0.1, g: 0.55, b: 1, a: 1}
+      _NebulaRim: {r: 0.3, g: 0.2, b: 0.65, a: 1}
+      _SnowColor: {r: 0.86, g: 0.91, b: 1, a: 1}
+      _SpaceColor: {r: 0.015, g: 0.01, b: 0.049999982, a: 1}
+      _VolumeInvSize: {r: 1000001, g: 1000001, b: 1000001, a: 1}
+      _VolumeMin: {r: 0, g: 0, b: 0, a: 1}
+      _XmasColorA: {r: 0.85, g: 0.04, b: 0.06, a: 1}
+      _XmasColorB: {r: 0.95, g: 0.95, b: 0.93, a: 1}
+      _XmasLight1: {r: 1, g: 0.1, b: 0.1, a: 1}
+      _XmasLight2: {r: 0.1, g: 1, b: 0.2, a: 1}
+      _XmasLight3: {r: 1, g: 0.75, b: 0.15, a: 1}
+      _XmasLight4: {r: 0.2, g: 0.45, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

@@ -1,0 +1,7 @@
+Assets/TUBBY_PROJECT/Scenes/BTM.unity: 1 missing scripts
+       1  XR Origin
+Assets/TUBBY_PROJECT/Scenes/Loading.unity: 1 missing scripts
+       1  XR Origin
+Assets/TUBBY_PROJECT/Scenes/Main Scene.unity: 0 missing scripts
+prefab Assets/GameObject/LCK Tablet For Direct.prefab: 1 missing
+TOTAL scenes 2, prefabs 1

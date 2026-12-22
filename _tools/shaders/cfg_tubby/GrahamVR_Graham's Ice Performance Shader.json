@@ -1,0 +1,61 @@
+{
+  "name": "GrahamVR/Graham's Ice Performance Shader",
+  "dir": "GrahamVR_Graham's Ice Performance Shader",
+  "out": "Assets/Shader/GrahamVR_Graham's Ice Performance Shader.shader",
+  "tags": "\"Queue\"=\"Transparent\" \"IgnoreProjector\"=\"True\" \"RenderType\"=\"Transparent\"",
+  "lod": 300,
+  "passes": [
+    {
+      "grab": "_BackgroundTexture"
+    },
+    {
+      "prefix": "IceMain",
+      "pass_name": "ICE_MAIN",
+      "vertex": "blob_0_2_vertex.hlsl",
+      "fragment": "blob_0_2_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL",
+        "2": "TANGENT",
+        "3": "TEXCOORD0"
+      },
+      "textures": {
+        "t0": "_NormalMap",
+        "t1": "_BackgroundTexture",
+        "t2": "_ReflectionCube",
+        "t3": "_MainTex",
+        "t4": "_IceMask"
+      },
+      "screen_textures": [
+        "_BackgroundTexture"
+      ],
+      "header": "float4 _MainTex_ST;",
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend SrcAlpha OneMinusSrcAlpha\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Back",
+      "patches": {
+        "vertex": [
+          [
+            "\\b_WorldSpaceLightPos0\\[(\\d+)\\]",
+            "transpose(unity_ObjectToWorld)[\\1]"
+          ],
+          [
+            "\\b_SpecColor\\[(\\d+)\\]",
+            "transpose(unity_WorldToObject)[\\1]"
+          ],
+          [
+            "\\b_FresnelPower\\[(\\d+)\\]",
+            "transpose(unity_MatrixVP)[\\1]"
+          ],
+          [
+            "\\b_ScatterStrength\\b",
+            "_MainTex_ST"
+          ],
+          [
+            "v_TEXCOORD1 = float4\\(v_TEXCOORD1\\.x, v_TEXCOORD1\\.y, _v45\\.zw\\.x, _v45\\.zw\\.y\\);",
+            "v_TEXCOORD1 = ComputeGrabScreenPos(_v45);   // was the Vulkan-only expansion of ComputeGrabScreenPos"
+          ]
+        ]
+      }
+    }
+  ]
+}

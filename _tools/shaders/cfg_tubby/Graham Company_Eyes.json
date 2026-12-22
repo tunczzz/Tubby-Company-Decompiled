@@ -1,0 +1,91 @@
+{
+  "name": "Graham Company/Eyes",
+  "dir": "Graham Company_Eyes",
+  "out": "Assets/Shader/Graham Company_Eyes.shader",
+  "_note": "Vertex cbuffer (ObjectToWorld c0, WorldToObject c4, MatrixVP c8) is mapped through the fragment $Globals layout and renamed back by the vertex patches. Only base and _SOFT_EDGES+_CUSTOM_CUBE were shipped; every material uses both. gl_FragCoord rebuilt from the world position (only feeds the near-fade dither).",
+  "tags": "\"Queue\"=\"Geometry\" \"RenderType\"=\"Opaque\"",
+  "lod": 200,
+  "passes": [
+    {
+      "pass_name": "FORWARD",
+      "prefix": "Eyes",
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend One Zero\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Back",
+      "pragmas": [
+        "#pragma shader_feature_local _SOFT_EDGES",
+        "#pragma shader_feature_local _CUSTOM_CUBE"
+      ],
+      "header": "// gl_FragCoord (near-fade 4x4 Bayer dither) is not passed by the generator: pixel position rebuilt from the world position\nfloat4 EyesFragCoord(float3 wp)\n{\n    float4 c = mul(UNITY_MATRIX_VP, float4(wp, 1.0f));\n    float2 ndc = c.xy / c.w;\n    if (_ProjectionParams.x < 0.0f) ndc.y = -ndc.y;\n    return float4((ndc * 0.5f + 0.5f) * _ScreenParams.xy, 0.0f, c.w);\n}",
+      "variants": [
+        {
+          "if": "defined(_SOFT_EDGES) || defined(_CUSTOM_CUBE)",
+          "vertex": "blob_0_10_vertex.hlsl",
+          "fragment": "blob_0_10_fragment.hlsl",
+          "params": "params_0_2.txt",
+          "inputs": {
+            "0": "POSITION",
+            "1": "NORMAL"
+          },
+          "textures": [
+            "_ReflectionCube"
+          ],
+          "patches": {
+            "vertex": [
+              [
+                "\\b_WorldSpaceCameraPos\\[",
+                "transpose(unity_ObjectToWorld)["
+              ],
+              [
+                "\\bunity_SHBr\\[",
+                "transpose(unity_WorldToObject)["
+              ],
+              [
+                "\\b_EyeWhite\\[",
+                "transpose(unity_MatrixVP)["
+              ]
+            ],
+            "fragment": [
+              [
+                "float4\\(gl_FragCoord\\.xyz, 1\\.0f / gl_FragCoord\\.w\\)",
+                "EyesFragCoord(f_TEXCOORD0)"
+              ]
+            ]
+          }
+        },
+        {
+          "vertex": "blob_0_8_vertex.hlsl",
+          "fragment": "blob_0_8_fragment.hlsl",
+          "params": "params_0_0.txt",
+          "inputs": {
+            "0": "POSITION",
+            "1": "NORMAL"
+          },
+          "textures": [
+            "unity_SpecCube0"
+          ],
+          "patches": {
+            "vertex": [
+              [
+                "\\b_WorldSpaceCameraPos\\[",
+                "transpose(unity_ObjectToWorld)["
+              ],
+              [
+                "\\bunity_SHBr\\[",
+                "transpose(unity_WorldToObject)["
+              ],
+              [
+                "\\bunity_SpecCube0_HDR\\[",
+                "transpose(unity_MatrixVP)["
+              ]
+            ],
+            "fragment": [
+              [
+                "float4\\(gl_FragCoord\\.xyz, 1\\.0f / gl_FragCoord\\.w\\)",
+                "EyesFragCoord(f_TEXCOORD0)"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

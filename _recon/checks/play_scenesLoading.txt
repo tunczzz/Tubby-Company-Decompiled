@@ -1,0 +1,6 @@
+Assets/TUBBY_PROJECT/Scenes/Loading.unity: played 14s, active scene now 'Loading', 2 errors (2 distinct)
+       1x DllNotFoundException: lck_core assembly:<unknown assembly> type:<unknown type> member:(null)  @ Liv.Lck.Core.LckCore.SetMaxLogLevel (Liv.Lck.Core.LevelFilter levelFilter) (at Assets/Plugins/Source/LIV.LCKCore/Liv.Lck.Core/LckCore.cs:34)
+       1x ArgumentNullException: Value cannot be null.
+ Parameter name: objectToRemove  @ UnityEditor.XR.Management.XRGeneralSettingsUpgrade.UpgradeSettingsToPerBuildTarget (System.String path) (at ./Library/PackageCache/com.unity.xr.management@e3a3882b360a/Editor/XRGeneralSettingsUpgrade.cs:25)
+    offline room: False, frames 28902, local body True, lightmaps 0, renderers with a lightmap 0, _Volume0 False
+    legs TubbyPlayer (menu, no movement)/TubbyBody: head moved 0.00 m, left foot 0.00 m, right 0.00 m; planted frames L 12964/12964 R 12964/12964; foot height L 0.11..0.11 R 0.11..0.11; widest stance 0.32 m

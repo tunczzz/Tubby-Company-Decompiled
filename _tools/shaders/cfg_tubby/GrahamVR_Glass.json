@@ -1,0 +1,165 @@
+{
+  "name": "GrahamVR/Glass",
+  "dir": "GrahamVR_Glass",
+  "out": "Assets/Shader/GrahamVR_Glass.shader",
+  "tags": "\"Queue\"=\"Transparent\" \"IgnoreProjector\"=\"True\" \"RenderType\"=\"Transparent\"",
+  "lod": 200,
+  "passes": [
+    {
+      "prefix": "GlassBack",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL",
+        "2": "TANGENT",
+        "3": "TEXCOORD0"
+      },
+      "textures": {
+        "t0": "_BumpMap",
+        "t1": "_MainTex",
+        "t2": "unity_SpecCube0",
+        "t3": "_Volume0",
+        "t4": "_Volume1",
+        "t5": "_Volume2"
+      },
+      "pragmas": [
+        "#pragma shader_feature BAKERY_VOLUME"
+      ],
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend SrcAlpha OneMinusSrcAlpha\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Front",
+      "variants": [
+        {
+          "if": "defined(BAKERY_VOLUME)",
+          "vertex": "blob_0_10_vertex.hlsl",
+          "fragment": "blob_0_10_fragment.hlsl",
+          "params": "params_0_2.txt",
+          "patches": {
+            "vertex": [
+              [
+                "\\b_WorldSpaceCameraPos\\[(\\d+)\\]",
+                "transpose(unity_ObjectToWorld)[\\1]"
+              ],
+              [
+                "\\b_Color\\[(\\d+)\\]",
+                "transpose(unity_WorldToObject)[\\1]"
+              ],
+              [
+                "\\b_Specular\\b",
+                "unity_WorldTransformParams"
+              ],
+              [
+                "\\b_VolumeMin\\[(\\d+)\\]",
+                "transpose(unity_MatrixVP)[\\1]"
+              ]
+            ]
+          }
+        },
+        {
+          "vertex": "blob_0_8_vertex.hlsl",
+          "fragment": "blob_0_8_fragment.hlsl",
+          "params": "params_0_0.txt",
+          "patches": {
+            "vertex": [
+              [
+                "\\b_WorldSpaceCameraPos\\[(\\d+)\\]",
+                "transpose(unity_ObjectToWorld)[\\1]"
+              ],
+              [
+                "\\bunity_SHAb\\[(\\d+)\\]",
+                "transpose(unity_WorldToObject)[\\1]"
+              ],
+              [
+                "\\bunity_SHC\\b",
+                "unity_WorldTransformParams"
+              ],
+              [
+                "\\bunity_SpecCube0_HDR\\[(\\d+)\\]",
+                "transpose(unity_MatrixVP)[\\1]"
+              ],
+              [
+                "\\b_RimColor\\b",
+                "_MainTex_ST"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "prefix": "GlassFront",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL",
+        "2": "TANGENT",
+        "3": "TEXCOORD0"
+      },
+      "textures": {
+        "t0": "_BumpMap",
+        "t1": "_MainTex",
+        "t2": "unity_SpecCube0",
+        "t3": "_Volume0",
+        "t4": "_Volume1",
+        "t5": "_Volume2"
+      },
+      "pragmas": [
+        "#pragma shader_feature BAKERY_VOLUME"
+      ],
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend SrcAlpha OneMinusSrcAlpha\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Back",
+      "variants": [
+        {
+          "if": "defined(BAKERY_VOLUME)",
+          "vertex": "blob_0_26_vertex.hlsl",
+          "fragment": "blob_0_26_fragment.hlsl",
+          "params": "params_0_2.txt",
+          "patches": {
+            "vertex": [
+              [
+                "\\b_WorldSpaceCameraPos\\[(\\d+)\\]",
+                "transpose(unity_ObjectToWorld)[\\1]"
+              ],
+              [
+                "\\b_Color\\[(\\d+)\\]",
+                "transpose(unity_WorldToObject)[\\1]"
+              ],
+              [
+                "\\b_Specular\\b",
+                "unity_WorldTransformParams"
+              ],
+              [
+                "\\b_VolumeMin\\[(\\d+)\\]",
+                "transpose(unity_MatrixVP)[\\1]"
+              ]
+            ]
+          }
+        },
+        {
+          "vertex": "blob_0_24_vertex.hlsl",
+          "fragment": "blob_0_24_fragment.hlsl",
+          "params": "params_0_0.txt",
+          "patches": {
+            "vertex": [
+              [
+                "\\b_WorldSpaceCameraPos\\[(\\d+)\\]",
+                "transpose(unity_ObjectToWorld)[\\1]"
+              ],
+              [
+                "\\bunity_SHAb\\[(\\d+)\\]",
+                "transpose(unity_WorldToObject)[\\1]"
+              ],
+              [
+                "\\bunity_SHC\\b",
+                "unity_WorldTransformParams"
+              ],
+              [
+                "\\bunity_SpecCube0_HDR\\[(\\d+)\\]",
+                "transpose(unity_MatrixVP)[\\1]"
+              ],
+              [
+                "\\b_RimColor\\b",
+                "_MainTex_ST"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

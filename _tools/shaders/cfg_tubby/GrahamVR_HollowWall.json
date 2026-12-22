@@ -1,0 +1,25 @@
+{
+  "name": "GrahamVR/HollowWall",
+  "dir": "GrahamVR_HollowWall",
+  "out": "Assets/Shader/GrahamVR_HollowWall.shader",
+  "tags": "\"RenderType\"=\"Opaque\"",
+  "lod": 100,
+  "passes": [
+    {
+      "prefix": "HollowWall",
+      "vertex": "blob_0_2_vertex.hlsl",
+      "fragment": "blob_0_2_fragment.hlsl",
+      "params": "_tools/shaders/params_tubby/hollow_params.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "TEXCOORD0"
+      },
+      "textures": [
+        "_SkyTex",
+        "_GroundTex"
+      ],
+      "state": "Blend One Zero\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Back",
+      "header": "// unity_CameraToWorld is a UnityCG builtin (per-eye in stereo); the program stores its columns\n#define _HW_CameraToWorldT transpose(unity_CameraToWorld)"
+    }
+  ]
+}

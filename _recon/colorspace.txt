@@ -1,0 +1,16 @@
+Bakery/Standard                                    linear-const 20976  gamma-const    0
+Graham Company/AnotherWaterShader                  linear-const 3848  gamma-const    0
+Graham Company/Tubby Fur                           linear-const 3156  gamma-const    0
+ProBuilder6/Standard Vertex Color                  linear-const 2756  gamma-const    0
+Standard                                           linear-const  900  gamma-const    0
+Particles/Standard Surface                         linear-const  720  gamma-const    0
+GrahamVR/Present                                   linear-const  444  gamma-const    0
+GrahamVR/Christmas Bulb                            linear-const  256  gamma-const    0
+GrahamVR/ParallaxLight                             linear-const  180  gamma-const    0
+GrahamVR/Merry Minty                               linear-const  154  gamma-const    0
+GrahamVR/Christmas String                          linear-const  128  gamma-const    0
+Oculus/Underlay Impostor                           linear-const  116  gamma-const    0
+GrahamVR/Gore Flesh                                linear-const    8  gamma-const    0
+GrahamVR/Gore Regrow                               linear-const    8  gamma-const    0
+Hidden/Internal-DepthNormalsTexture                linear-const    4  gamma-const    0
+TOTAL {'linear': 33658, 'gamma': 0}

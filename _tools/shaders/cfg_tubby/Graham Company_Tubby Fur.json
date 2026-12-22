@@ -1,0 +1,226 @@
+{
+ "_comment": "Built by _tools/shaders/params_tubby/tubbyfur_build.py (GLES3 HLSLcc programs; the SPIR-V of this shader does not decode). Forward base: DIRECTIONAL LIGHTPROBE_SH + Bakery volume program per material keyword set used by Assets/Material; forward add: POINT/SPOT/DIRECTIONAL without shadows/cookies; ShadowCaster: Unity standard caster. DEFERRED and the LOD 150 SubShader are not emitted.",
+ "name": "Graham Company/Tubby Fur",
+ "out": "Assets/Shader/Graham Company_Tubby Fur.shader",
+ "tags": "\"RenderType\"=\"Opaque\" \"PerformanceChecks\"=\"False\"",
+ "lod": 300,
+ "fallback": "VertexLit",
+ "passes": [
+  {
+   "pass_name": "FORWARD",
+   "state": "Tags { \"LightMode\"=\"ForwardBase\" \"SHADOWSUPPORT\"=\"true\" }\n\t\t\tBlend [_SrcBlend] [_DstBlend]\n\t\t\tZWrite [_ZWrite]\n\t\t\tCull [_BAKERY_2SIDED]",
+   "pragmas": [
+    "#pragma shader_feature _NORMALMAP",
+    "#pragma shader_feature _METALLICGLOSSMAP",
+    "#pragma shader_feature_local CORRUPTION_ON",
+    "#pragma shader_feature_local NEBULA_ON",
+    "#pragma shader_feature_local NEWYEAR_ON",
+    "#pragma shader_feature_local CUBEREFL_ON",
+    "#pragma shader_feature_local XMAS_ON",
+    "#pragma shader_feature_local FROZEN_ON"
+   ],
+   "variants": [
+    {
+     "if": "defined(CORRUPTION_ON)",
+     "entry": 1092,
+     "tag": "fb_corr"
+    },
+    {
+     "if": "defined(NEBULA_ON)",
+     "entry": 1096,
+     "tag": "fb_neb"
+    },
+    {
+     "if": "defined(NEWYEAR_ON)",
+     "entry": 1100,
+     "tag": "fb_ny"
+    },
+    {
+     "if": "defined(CUBEREFL_ON)",
+     "entry": 1104,
+     "tag": "fb_cube"
+    },
+    {
+     "if": "defined(XMAS_ON)",
+     "entry": 1108,
+     "tag": "fb_xmas"
+    },
+    {
+     "if": "defined(FROZEN_ON)",
+     "entry": 1112,
+     "tag": "fb_frozen"
+    },
+    {
+     "if": "defined(_METALLICGLOSSMAP)",
+     "entry": 1088,
+     "tag": "fb_base"
+    },
+    {
+     "if": "defined(_NORMALMAP)",
+     "entry": 1084,
+     "tag": "fb_nrm"
+    },
+    {
+     "entry": 1116,
+     "tag": "fb_bare"
+    }
+   ]
+  },
+  {
+   "pass_name": "FORWARD_DELTA",
+   "state": "Tags { \"LightMode\"=\"ForwardAdd\" \"SHADOWSUPPORT\"=\"true\" }\n\t\t\tBlend [_SrcBlend] One\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Back",
+   "pragmas": [
+    "#pragma multi_compile_fwdadd",
+    "#pragma shader_feature _NORMALMAP",
+    "#pragma shader_feature _METALLICGLOSSMAP",
+    "#pragma shader_feature_local CORRUPTION_ON",
+    "#pragma shader_feature_local NEBULA_ON",
+    "#pragma shader_feature_local NEWYEAR_ON",
+    "#pragma shader_feature_local CUBEREFL_ON",
+    "#pragma shader_feature_local XMAS_ON",
+    "#pragma shader_feature_local FROZEN_ON"
+   ],
+   "variants": [
+    {
+     "if": "(defined(POINT) || defined(POINT_COOKIE)) && defined(CORRUPTION_ON)",
+     "entry": 3612,
+     "tag": "fa_point_corr"
+    },
+    {
+     "if": "(defined(POINT) || defined(POINT_COOKIE)) && defined(NEBULA_ON)",
+     "entry": 3616,
+     "tag": "fa_point_neb"
+    },
+    {
+     "if": "(defined(POINT) || defined(POINT_COOKIE)) && defined(NEWYEAR_ON)",
+     "entry": 3620,
+     "tag": "fa_point_ny"
+    },
+    {
+     "if": "(defined(POINT) || defined(POINT_COOKIE)) && defined(CUBEREFL_ON)",
+     "entry": 3624,
+     "tag": "fa_point_cube"
+    },
+    {
+     "if": "(defined(POINT) || defined(POINT_COOKIE)) && defined(XMAS_ON)",
+     "entry": 3628,
+     "tag": "fa_point_xmas"
+    },
+    {
+     "if": "(defined(POINT) || defined(POINT_COOKIE)) && defined(FROZEN_ON)",
+     "entry": 3632,
+     "tag": "fa_point_frozen"
+    },
+    {
+     "if": "(defined(POINT) || defined(POINT_COOKIE)) && defined(_METALLICGLOSSMAP)",
+     "entry": 3608,
+     "tag": "fa_point_base"
+    },
+    {
+     "if": "(defined(POINT) || defined(POINT_COOKIE)) && defined(_NORMALMAP)",
+     "entry": 3604,
+     "tag": "fa_point_nrm"
+    },
+    {
+     "if": "(defined(POINT) || defined(POINT_COOKIE))",
+     "entry": 3168,
+     "tag": "fa_point_bare"
+    },
+    {
+     "if": "defined(SPOT) && defined(CORRUPTION_ON)",
+     "entry": 3216,
+     "tag": "fa_spot_corr"
+    },
+    {
+     "if": "defined(SPOT) && defined(NEBULA_ON)",
+     "entry": 3220,
+     "tag": "fa_spot_neb"
+    },
+    {
+     "if": "defined(SPOT) && defined(NEWYEAR_ON)",
+     "entry": 3224,
+     "tag": "fa_spot_ny"
+    },
+    {
+     "if": "defined(SPOT) && defined(CUBEREFL_ON)",
+     "entry": 3228,
+     "tag": "fa_spot_cube"
+    },
+    {
+     "if": "defined(SPOT) && defined(XMAS_ON)",
+     "entry": 3232,
+     "tag": "fa_spot_xmas"
+    },
+    {
+     "if": "defined(SPOT) && defined(FROZEN_ON)",
+     "entry": 3236,
+     "tag": "fa_spot_frozen"
+    },
+    {
+     "if": "defined(SPOT) && defined(_METALLICGLOSSMAP)",
+     "entry": 3212,
+     "tag": "fa_spot_base"
+    },
+    {
+     "if": "defined(SPOT) && defined(_NORMALMAP)",
+     "entry": 3208,
+     "tag": "fa_spot_nrm"
+    },
+    {
+     "if": "defined(SPOT)",
+     "entry": 3240,
+     "tag": "fa_spot_bare"
+    },
+    {
+     "if": "defined(CORRUPTION_ON)",
+     "entry": 3180,
+     "tag": "fa_directional_corr"
+    },
+    {
+     "if": "defined(NEBULA_ON)",
+     "entry": 3184,
+     "tag": "fa_directional_neb"
+    },
+    {
+     "if": "defined(NEWYEAR_ON)",
+     "entry": 3188,
+     "tag": "fa_directional_ny"
+    },
+    {
+     "if": "defined(CUBEREFL_ON)",
+     "entry": 3192,
+     "tag": "fa_directional_cube"
+    },
+    {
+     "if": "defined(XMAS_ON)",
+     "entry": 3196,
+     "tag": "fa_directional_xmas"
+    },
+    {
+     "if": "defined(FROZEN_ON)",
+     "entry": 3200,
+     "tag": "fa_directional_frozen"
+    },
+    {
+     "if": "defined(_METALLICGLOSSMAP)",
+     "entry": 3176,
+     "tag": "fa_directional_base"
+    },
+    {
+     "if": "defined(_NORMALMAP)",
+     "entry": 3172,
+     "tag": "fa_directional_nrm"
+    },
+    {
+     "entry": 3204,
+     "tag": "fa_directional_bare"
+    }
+   ]
+  },
+  {
+   "pass_name": "ShadowCaster",
+   "kind": "shadowcaster",
+   "state": "Tags { \"LightMode\"=\"ShadowCaster\" \"SHADOWSUPPORT\"=\"true\" }\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Back"
+  }
+ ]
+}

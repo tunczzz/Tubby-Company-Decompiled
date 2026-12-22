@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98792bf852dcd148b4c936ebfba2dbf1, type: 3}
+  m_Name: SecureLogin
+  m_EditorClassIdentifier:
+  WorkerUrl: https://tubby-auth.stelladevvv.workers.dev
+  SigningKeyN: qXu6-6FXlrs8z4QyAo3h0G_ttfQdBrLstBHYQ6kgu-QibE9llg5Q0T38er-NN7mPk-S4Mgb5cKrVNvDKO_3JT_hktiXgkjbQNs9mFR6ZRoZNPaRh3W-Nu_DXsQk04ZqMuUYlLHEaiYR1vKMdocdLH9W60il8QInBMItPdfMxCFFxwDI-o0bxuWMkbsypBlBxacS3kTX1haWRPezcmf1GsAm91f85qzmGhT4nHeGb1dGhvWd-IePXh1erh9WfwKCC6yIL-ELA_phju9sUnWuo9fvomVhZkbHT-WqFkZQKcNJ3JDOsadQp1sEyX4DT-9x97WCDqHU9YApJBfvGvGE6Qw
+  SigningKeyE: AQAB
+  Font: {fileID: 11400000, guid: b248f9516ca69774cbf4bd52706c31e6, type: 2}

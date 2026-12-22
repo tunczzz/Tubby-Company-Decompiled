@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c7de873c90375b52a6181715aecc438, type: 3}
+  m_Name: PoPincher Monster Gore
+  m_EditorClassIdentifier:
+  body: {fileID: 4300000, guid: c50bd983aa2aa8c4085d7d409debd856, type: 2}
+  cuts:
+  - rootBone: upperarm.L
+    limb: {fileID: 4300000, guid: 3d996e39edc46fe4fb3c3e671f383130, type: 2}
+    stumpPos: {x: -0.0039499593, y: 0.1314155, z: -0.0076246387}
+    stumpDir: {x: -0.010734279, y: 0.9815661, z: -0.1908217}
+    endPos: {x: -0.0035129432, y: 0.040664133, z: 0.00014902563}
+    endDir: {x: 6.250945E-07, y: -1, z: -1.9061722E-06}
+    stumpRadius: 0.07701482
+    endRadius: 0.077014804
+    bindLocalRotation: {x: -0.09584296, y: -0.0021044759, z: 0.005594379, w: 0.9953786}
+  - rootBone: upperarm.R
+    limb: {fileID: 4300000, guid: ee0fcaca752168f45a199d4e84a3bba6, type: 2}
+    stumpPos: {x: 0.0039497605, y: 0.13141558, z: -0.007624769}
+    stumpDir: {x: 0.01073335, y: 0.98156554, z: -0.19082445}
+    endPos: {x: 0.0035126284, y: 0.040664498, z: 0.00014824735}
+    endDir: {x: 2.757376E-07, y: -1, z: 1.0041464E-06}
+    stumpRadius: 0.07701484
+    endRadius: 0.07701483
+    bindLocalRotation: {x: -0.09584291, y: 0.0021045331, z: -0.00559436, w: 0.99537855}
+  - rootBone: thigh.L
+    limb: {fileID: 4300000, guid: d0b3eacd1f6266d42a6ff611d95851ad, type: 2}
+    stumpPos: {x: -0.17130081, y: -0.34689322, z: 0.13721834}
+    stumpDir: {x: -0.09252992, y: -0.92336816, z: 0.37259832}
+    endPos: {x: -0.002093656, y: 0.28750557, z: 0.013758967}
+    endDir: {x: -9.609619E-08, y: -1, z: 1.5103952E-07}
+    stumpRadius: 0.128171
+    endRadius: 0.12817097
+    bindLocalRotation: {x: 0.21444127, y: 0.1750602, z: 0.95692164, w: 0.08757774}
+  - rootBone: thigh.R
+    limb: {fileID: 4300000, guid: e6f01270593c477479c0ed769e47f401, type: 2}
+    stumpPos: {x: 0.17130087, y: -0.34689322, z: 0.13721824}
+    stumpDir: {x: 0.0925302, y: -0.9233682, z: 0.37259814}
+    endPos: {x: 0.0020937177, y: 0.28750557, z: 0.013758984}
+    endDir: {x: -9.852314E-08, y: -1, z: 1.455026E-07}
+    stumpRadius: 0.128171
+    endRadius: 0.12817097
+    bindLocalRotation: {x: -0.21444136, y: 0.17506015, z: 0.9569217, w: -0.08757796}

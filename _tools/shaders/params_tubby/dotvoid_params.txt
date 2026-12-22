@@ -1,0 +1,19 @@
+cbuffer VertCB size=192
+  @0     unity_ObjectToWorld  float4x4
+  @64    unity_WorldToObject  float4x4
+  @128   unity_MatrixVP  float4x4
+cbuffer $Globals size=108
+  @0     _Time  float4
+  @16    _WorldSpaceCameraPos  float3
+  @32    _Back  float4
+  @48    _Tint  float4
+  @64    _RingCol  float4
+  @80    _StarDensity  float
+  @84    _StarBrightness  float
+  @88    _TwinkleSpeed  float
+  @92    _Ring  float
+  @96    _Pool  float
+  @100   _PoolStr  float
+  @104   _Haze  float
+
+# raw tokens

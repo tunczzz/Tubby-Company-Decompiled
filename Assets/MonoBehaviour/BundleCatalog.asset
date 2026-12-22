@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c391b26d0de48340f24de6a42634c114, type: 3}
+  m_Name: BundleCatalog
+  m_EditorClassIdentifier:
+  Bundles:
+  - Id: Stella
+    DisplayName: STELLA
+    Description: Play as Stella
+    Sku:
+    GrantItems:
+    - Stella
+    Gold: 0
+    Render: {fileID: 21300000, guid: 8a0e91f96e8797748a4afc6733108846, type: 2}
+  - Id: iCESKIN
+    DisplayName: ICE SKIN
+    Description:
+    Sku:
+    GrantItems: []
+    Gold: 0
+    Render: {fileID: 21300000, guid: 98e29ceeba420e143a64981eefe9fc63, type: 2}
+  - Id: VIP
+    DisplayName: VIP BUNDLE
+    Description:
+    Sku: vip_bundle
+    GrantItems:
+    - VIP
+    - VIPHat
+    - VIPSuit
+    - VIP_SKIN
+    - VIP_EYE
+    - Briefcase
+    Gold: 5000
+    Render: {fileID: 21300000, guid: fe7c550e7e6f8ce41a75d9791afc54d1, type: 2}
+  - Id: GalaxySkin
+    DisplayName: GALAXY SKIN
+    Description:
+    Sku: galaxy_skin
+    GrantItems:
+    - Nebula
+    - GALAXY_EYE
+    Gold: 500
+    Render: {fileID: 21300000, guid: d106ba8f3c75f61468ca6737c7e73dba, type: 2}
+  - Id: candy_cane
+    DisplayName: CANDY CANE
+    Description:
+    Sku:
+    GrantItems: []
+    Gold: 0
+    Render: {fileID: 21300000, guid: d3f90a27a15d9ac4ca3d56093e8929bb, type: 2}
+  - Id: NewYearPack
+    DisplayName: NEW YEAR PACK
+    Description:
+    Sku:
+    GrantItems: []
+    Gold: 0
+    Render: {fileID: 21300000, guid: d5e9ed4e23162d5479b622b5a4ba5439, type: 2}
+  - Id: Militarypack
+    DisplayName: MILITARY PACK
+    Description:
+    Sku: military_pack
+    GrantItems:
+    - Helm
+    - Vest
+    Gold: 750
+    Render: {fileID: 21300000, guid: a4dca0602b6fa5b4eaf7c82ce757d79a, type: 2}
+  - Id: XmasSanta2026
+    DisplayName: XMAS SANTA 2026
+    Description:
+    Sku: santa_bundle
+    GrantItems:
+    - SantaHat
+    - SantaSuit
+    Gold: 500
+    Render: {fileID: 21300000, guid: 0ab5c059bfb801545a7d42974668b37a, type: 2}
+  - Id: SnowMan
+    DisplayName: SNOWMAN
+    Description:
+    Sku: snowman_bundle
+    GrantItems:
+    - SnowManBundle
+    Gold: 500
+    Render: {fileID: 21300000, guid: 05f1624d8d531484f87e3a87948665da, type: 2}
+  - Id: OGPack
+    DisplayName: OG PACK
+    Description:
+    Sku: og_pack
+    GrantItems:
+    - Shirt
+    - Belt
+    - Frostbite
+    Gold: 1000
+    Render: {fileID: 21300000, guid: 323ba280af3a8a34c88205f1db532660, type: 2}
+  - Id: iCESKIN_4
+    DisplayName: ICE SKIN 4
+    Description:
+    Sku:
+    GrantItems: []
+    Gold: 0
+    Render: {fileID: 0}
+  - Id: iCESKIN_5
+    DisplayName: ICE SKIN 5
+    Description:
+    Sku:
+    GrantItems: []
+    Gold: 0
+    Render: {fileID: 0}
+  - Id: XmasPack
+    DisplayName: XMAS PACK
+    Description:
+    Sku: xmas_pack
+    GrantItems:
+    - SantaHat
+    - SantaSuit
+    - SnowManBundle
+    - XMAS_SKIN
+    Gold: 1000
+    Render: {fileID: 21300000, guid: d329551cc88b2cc489c8a84499095a42, type: 2}
+  - Id: SkinPack
+    DisplayName: SKIN PACK
+    Description:
+    Sku: skin_pack
+    GrantItems:
+    - XMAS_SKIN
+    - New Year
+    - ICE_SKIN
+    Gold: 750
+    Render: {fileID: 21300000, guid: 09d5125c0039ba84eba1815204492dc7, type: 2}
+  - Id: RandomBundle
+    DisplayName: RANDOM BUNDLE
+    Description: One random cosmetic. Something you don't have yet whenever possible.
+    Sku: random_bundle
+    GrantItems:
+    - SantaHat
+    - SantaSuit
+    - SnowManBundle
+    - XMAS_SKIN
+    - New Year
+    - ICE_SKIN
+    - Helm
+    - Vest
+    - Shirt
+    - Belt
+    - Frostbite
+    - Nebula
+    - GALAXY_EYE
+    Gold: 0
+    Render: {fileID: 21300000, guid: aa4f3c691728a0145b920d291e87752b, type: 2}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 203785ca3c9df13989d52c7f245f9484, type: 3}
+  m_Name: PurchaseNotice
+  m_EditorClassIdentifier:
+  font: {fileID: 11400000, guid: b248f9516ca69774cbf4bd52706c31e6, type: 2}
+  background: {r: 0, g: 0, b: 0, a: 0.96}
+  success: {r: 0.24, g: 1, b: 0.54, a: 1}
+  fail: {r: 1, g: 0.23, b: 0.31, a: 1}
+  info: {r: 1, g: 0.81, b: 0.23, a: 1}
+  body: {r: 1, g: 1, b: 1, a: 1}
+  width: 0.33
+  seconds: 1.5
+  aboveHand: 0.13

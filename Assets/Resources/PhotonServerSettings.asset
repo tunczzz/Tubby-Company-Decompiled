@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ef2ef925ee12734adc57bc9580e9294, type: 3}
+  m_Name: PhotonServerSettings
+  m_EditorClassIdentifier:
+  AppSettings:
+    AppIdRealtime: REDACTED
+    AppIdFusion:
+    AppIdChat:
+    AppIdVoice: REDACTED
+    AppIdVideo:
+    AppVersion:
+    UseNameServer: 1
+    FixedRegion: us
+    Server:
+    Port: 0
+    ProxyServer:
+    Protocol: 0
+    EnableProtocolFallback: 1
+    AuthMode: 0
+    EnableLobbyStatistics: 0
+    NetworkLogging: 1
+  DevRegion:
+  PunLogging: 0
+  EnableSupportLogger: 0
+  RunInBackground: 1
+  StartInOfflineMode: 0
+  RpcList:
+  - CantHearYou
+  - ChangeColour
+  - HeresWhy
+  - ClickRpc
+  - DestroyRpc
+  - DestroySpaceship
+  - Fire
+  - RespawnSpaceship
+  - RPC_RefreshPlayerValues
+  - RPCRefreshPlayerValues
+  - SetRGBMonkey
+  - RPC_PushBody
+  - RPC_Shot
+  - RpcClearBuffer
+  - RpcNonServerOwnedTeleportFromServer
+  - RpcTeleport
+  - RPC_Damage
+  - RPC_Fire
+  - RPC_Release
+  - RPC_Hide
+  - RPC_Respawn
+  - RPC_Sound
+  - RPC_ClearVote
+  - RPC_Killed
+  - RPC_RequestKill
+  - RPC_Grabbed
+  - RPC_Released
+  - RPC_RequestRip
+  - RPC_Ripped
+  - RPC_Knock
+  - RPC_PoundFx
+  - RPC_RequestBlast
+  - RPC_DropPiece
+  - RPC_Hold
+  - RPC_Tear
+  - RPC_Unhold
+  - RPC_Pull
+  - RPC_Unpull
+  - RPC_Pose
+  - RPC_PiecePose
+  - RPC_Reset
+  - RPC_Rip
+  - RPC_Recycled
+  - RPC_Pop
+  - RPC_Impact
+  - RPC_Escaped
+  - RPC_RequestEscape
+  - RpcCatch
+  - RPC_GoreReset
+  - RPC_GoreSplit
+  - RPC_GoreTear
+  - RPC_SelfLate
+  - RPC_SelfRip
+  - RPC_SelfGrab
+  - RPC_SelfLetGo
+  - RPC_ArmHolster

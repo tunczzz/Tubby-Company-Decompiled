@@ -1,0 +1,7 @@
+Assets/Scripts/Assembly-CSharp/GrahamVR/BTM/GrahamVRBtmMonsterAvatars.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/BTM/GrahamVRBtmRoundProps.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/BTM/GrahamVRBtmMonsterSize.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/GrahamVRGoreShowcase.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Scrap/GrahamVRMonsterTracker.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/GrahamVRGoreStand.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/BTM/GrahamVRBtmSonarPing.cs

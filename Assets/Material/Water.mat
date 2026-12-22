@@ -1,0 +1,146 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Water
+  m_Shader: {fileID: 4800000, guid: 648b44b1b3c5ea149a2b25a3e6cd5d41, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      Texture2D_7eff4c63afa4499d8c396efd4bf4baf6:
+        m_Texture: {fileID: 2800000, guid: 09b0cf96a1962bd4d9ef91d958d70171, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      Texture2D_e33b1165196f44738292e9c56922108c:
+        m_Texture: {fileID: 2800000, guid: c4f9c2bfa921a954ab5f8bd79fc683fd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      Vector1_022990783bf54baca63d2ac233351e87: -1345
+      Vector1_0b54e8440fba4ca79576985d3012fff4: 0
+      Vector1_111ba7498ad845238fd3e47c4cb15527: 1
+      Vector1_172420c9dbf54cd3b1d2bbfc58080584: 2.67
+      Vector1_1d85cf92e649419d9e2d1a0471f15134: 0.3
+      Vector1_20df93eada1f4070943c50f03f150e81: 1
+      Vector1_2d7e3b4bd51c4910bf99fc7c167bc81b: 0.06
+      Vector1_2e7dbfe7e8f34beb9c6b0da88594d623: 1
+      Vector1_32ce033015ae4e4e9f8799a4d13a13f0: 0
+      Vector1_4404b753c5fd4ca894e8635bff65f1dc: 75
+      Vector1_44096dc5cfb44c4388195a47cb47e061: 0
+      Vector1_53c3cf44b0fa4c54a3f44d669f98d684: 0
+      Vector1_549ba8009d9b4d52afb7b5fd5463f190: 0
+      Vector1_5ae3496044ab4c90a7cb4a983a3a45a4: 0
+      Vector1_6823ce837c7b4e3ba7b8e737fb6cd88d: 0
+      Vector1_68728a8e9f9a48639a9bd1b503b4a292: 0
+      Vector1_7e7f1c801c7d4660a55f87fb4404ec7b: 0
+      Vector1_8d990c6cef894c63b678f21eaddce9a4: 0.6
+      Vector1_9f41615fbe6f47388e5b8b045a045e31: 0
+      Vector1_a3f9d782a4564d519f9a84c642042f9c: 1
+      Vector1_a47f0c5c6ecf4348843d0e0c51ff2354: 0
+      Vector1_b4651e1c4a334bef8c36a54b0b6c423c: 1
+      Vector1_b4651e1c4a334bef8c36a54b0b6c423c_1: 0
+      Vector1_b859d9ac731e452eae119e07a5a28e8f: 1.12
+      Vector1_bf06b849c0bf441a8ded7f5c27c3097f: 0
+      Vector1_cb57562c85b847b0b3fc69d44ea9d8f7: 1
+      Vector1_d85ef64be5ed412e972593afe663e475: 0
+      Vector1_dd43702156eb4f87aa0f632fe7eef6df: 0
+      Vector1_e2719c30786a4d4b804af8152444e446: 0
+      Vector1_eb5c2bd0aa4c4be69d005a400e51edaf: 0
+      Vector1_f43f3972eb7941169f3013ad2ece79a8: 1
+      Vector1_f5bb9d12c300453cb388a05fc42d63cc: 0
+      Vector1_f8914effb3024a26994c7d3939d6cc23: 500
+      Vector1_feb9bfde02b642f5b50f3b07a3116a7f: 1
+      _AddFoamFromNormal: 4
+      _Alpha: 1
+      _BUILTIN_QueueControl: 1
+      _BUILTIN_QueueOffset: 0
+      _BumpScale: 1
+      _Density: 1
+      _DepthDist: 1.2
+      _DiffuseNormalUp: 0.25
+      _DstBlend: 0
+      _EdgeBlend: 2
+      _EnableRefraction: 1
+      _EnvironmentReflections: 1
+      _FadeDist: 40
+      _Foam: 1
+      _FoamDist: 0.35
+      _FoamScale: 4
+      _FoamSlopStrength: 0.85
+      _FoamSmoothness: 0.3
+      _FoamSoftIntersectionFactor: 0.5
+      _FoamTiling: 2
+      _Foam_Distance: 0.45
+      _FresnelPower: 1
+      _Help: 1
+      _Metallic: 0.25
+      _MinAlpha: 0.35
+      _Noise_Scale: 0.023
+      _OrthoSpport: 0
+      _QueueControl: 0
+      _QueueOffset: -50
+      _ReceiveShadows: 1
+      _Reflect: 1
+      _ReflectionBumpScale: 0.3
+      _Refract: 0.03
+      _Refraction: 0.029
+      _Ripple: 1.6
+      _Smoothness: 1
+      _Sparkle: 0.6
+      _SpecularHighlights: 1
+      _Speed: 0.12
+      _SunGloss: 160
+      _SunPower: 1.2
+      _Transparency: 1
+      _WaveHeight: 0.6
+      _Wave_Speed: 0.00677
+      _ZTest: 4
+      _ZWrite: 1
+    m_Colors:
+      Color_27229410196545d28f4d3dd222f1e72e: {r: 0.62264144, g: 0.1285424, b: 0.027020222, a: 0.61960787}
+      Color_2e1b98459f464ea7b1383c9594fd91d0: {r: 1, g: 1, b: 1, a: 0}
+      Color_785d28f280074f10b0a03ab445e73eb8: {r: 1, g: 1, b: 1, a: 0}
+      Color_82c68091443e493ab937c1ff24f459ab: {r: 0, g: 0, b: 0, a: 0}
+      Color_a93ce7fc08ce4320aeec4cf514067ef4: {r: 0, g: 0, b: 0, a: 0}
+      Color_b652c64b9b0a4826a707c0a44589e11a: {r: 1, g: 1, b: 1, a: 1}
+      Color_d925d3df582c44fb8fb4a7e86c5840e4: {r: 1, g: 1, b: 1, a: 0}
+      Vector2_1b3bf3e86673452d81551df6f152c93e: {r: 123, g: 0, b: 0, a: 0}
+      Vector2_fd67f1a4adff4db694b79e9cecae58f7: {r: 123, g: 0, b: 0, a: 0}
+      Vector4_0531145fc8bd4885a11bbfd5e06d8bde: {r: 6, g: 6, b: 0.5, a: 0}
+      Vector4_27a9db8b824d495cb6e7c00f41c35a26: {r: 0.1, g: 0.1, b: 0, a: 0.05}
+      Vector4_30ff1b7c168246afafa779c6e55a1329: {r: 1, g: 123, b: 123, a: 0}
+      Vector4_3a21fc081f344589a414937003b43a34: {r: 0, g: 0.1, b: 0.1, a: 0}
+      Vector4_4e6871ac5d8d4359a7b8fc49a33734d7: {r: 0.2, g: 0.2, b: 0.2, a: 0.1}
+      Vector4_53f60360df3b451eaaee3798d498abfd: {r: 0, g: 0, b: 0, a: 0}
+      _Color: {r: 0.19999996, g: 0.8, b: 0.9, a: 1}
+      _Deep: {r: 0.004, g: 0.012, b: 0.02, a: 1}
+      _FoamColor: {r: 0.8, g: 0.9, b: 0.95, a: 1}
+      _FoamSpeed: {r: 0.1, g: 0, b: 0, a: 0}
+      _Foam_Color: {r: 0.6697668, g: 0.7791783, b: 0.8207547, a: 0.5686275}
+      _Horizon: {r: 0.049999982, g: 0.21999997, b: 0.26999995, a: 1}
+      _Scatter: {r: 0.01, g: 0.06999998, b: 0.089999996, a: 1}
+      _SecondaryTilingSpeedRefractBump: {r: 2, g: 2.3, b: 0.1, a: 1}
+      _Shine: {r: 0.16499996, g: 0.8399999, b: 0.92, a: 1}
+      _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+      _Speed: {r: 0.1, g: 0, b: 0, a: 0}
+      _Water_Color: {r: 0.28595585, g: 0.36200452, b: 0.3962264, a: 0.6509804}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

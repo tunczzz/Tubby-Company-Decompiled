@@ -1,0 +1,32 @@
+{
+  "name": "GrahamVR/Gore Blood Drop",
+  "dir": "GrahamVR_Gore Blood Drop",
+  "out": "Assets/Shader/GrahamVR_Gore Blood Drop.shader",
+  "tags": "\"Queue\"=\"AlphaTest\" \"IgnoreProjector\"=\"True\" \"RenderType\"=\"TransparentCutout\"",
+  "passes": [
+    {
+      "prefix": "GoreBloodDrop",
+      "vertex": "blob_0_8_vertex.hlsl",
+      "fragment": "blob_0_8_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "TEXCOORD0"
+      },
+      "textures": {
+        "t0": "_Volume0",
+        "t1": "_Volume1",
+        "t2": "_Volume2"
+      },
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend One Zero\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Off",
+      "patches": {
+        "vertex": [
+          [
+            "\\b_WorldSpaceCameraPos\\b",
+            "_WorldSpaceLightPos0"
+          ]
+        ]
+      }
+    }
+  ]
+}

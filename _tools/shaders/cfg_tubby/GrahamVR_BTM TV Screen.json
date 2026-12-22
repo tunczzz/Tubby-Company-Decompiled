@@ -1,0 +1,19 @@
+{
+  "name": "GrahamVR/BTM TV Screen",
+  "dir": "GrahamVR_BTM TV Screen",
+  "out": "Assets/Shader/GrahamVR_BTM TV Screen.shader",
+  "tags": "\"Queue\"=\"Geometry\" \"RenderType\"=\"Opaque\"",
+  "lod": 100,
+  "fallback": "Unlit/Texture",
+  "passes": [
+    {
+      "prefix": "TVScreen",
+      "vertex": "blob_0_2_vertex.hlsl",
+      "fragment": "blob_0_2_fragment.hlsl",
+      "params": "_tools/shaders/params_tubby/tv_params.txt",
+      "inputs": {"0": "POSITION", "1": "TEXCOORD0"},
+      "textures": ["_MainTex"],
+      "state": "Blend One Zero\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Back"
+    }
+  ]
+}

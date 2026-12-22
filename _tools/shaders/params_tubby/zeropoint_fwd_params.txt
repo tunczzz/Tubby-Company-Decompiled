@@ -1,0 +1,36 @@
+cbuffer VertCB size=180
+  @0     _Time  float4
+  @16    _ProjectionParams  float4
+  @32    unity_ObjectToWorld  float4x4
+  @96    unity_MatrixVP  float4x4
+  @160   _VertWobbleAmp  float
+  @164   _VertWobbleFreq  float
+  @168   _VertWobbleSpeed  float
+  @172   _NoiseScale  float
+  @176   _NoiseSpeed  float
+cbuffer $Globals size=164
+  @0     _Time  float4
+  @16    _ScreenParams  float4
+  @32    _CoreColor  float4
+  @48    _EdgeColor  float4
+  @64    _RimColor  float4
+  @80    _SparkColor  float4
+  @96    _Radius  float
+  @100   _EdgeWidth  float
+  @104   _UVWobbleAmp  float
+  @108   _UVWobbleFreq  float
+  @112   _UVWobbleSpeed  float
+  @116   _NoiseScale  float
+  @120   _NoiseSpeed  float
+  @124   _NoiseStrength  float
+  @128   _DitherBandWidth  float
+  @132   _DitherContrast  float
+  @136   _DitherScale  float
+  @140   _SparkDensity  float
+  @144   _SparkSpeed  float
+  @148   _SparkSize  float
+  @152   _PulseSpeed  float
+  @156   _PulseStrength  float
+  @160   _EmissionIntensity  float
+
+# raw tokens

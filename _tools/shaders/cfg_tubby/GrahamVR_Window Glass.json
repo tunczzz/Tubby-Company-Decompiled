@@ -1,0 +1,167 @@
+{
+  "name": "GrahamVR/Window Glass",
+  "dir": "GrahamVR_Window Glass",
+  "out": "Assets/Shader/GrahamVR_Window Glass.shader",
+  "_note": "Vertex cbuffer (ObjectToWorld c0, WorldToObject c4, MatrixVP c8) has no params layout; the generator maps it through the fragment $Globals layout, the vertex patches rename those three names back to the matrices. gl_FrontFacing is not passed by the generator: rebuilt from the interpolated normal vs the eye (flat panes). Grab y sign follows UNITY_UV_STARTS_AT_TOP (the Vulkan program has -1 baked in).",
+  "tags": "\"Queue\"=\"Transparent\" \"IgnoreProjector\"=\"True\" \"RenderType\"=\"Transparent\"",
+  "lod": 200,
+  "passes": [
+    {
+      "grab": "_GrahamGlassGrab"
+    },
+    {
+      "prefix": "WindowGlass",
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend SrcAlpha OneMinusSrcAlpha\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Off",
+      "pragmas": [
+        "#pragma shader_feature_local BAKERY_VOLUME",
+        "#pragma shader_feature_local GLASS_PRIVACY"
+      ],
+      "screen_textures": [
+        "_GrahamGlassGrab"
+      ],
+      "header": "#if UNITY_UV_STARTS_AT_TOP   // ComputeGrabScreenPos y scale (the shipped Vulkan program has the flip baked in)\n#define GLASS_GRAB_YSIGN -1.0f\n#else\n#define GLASS_GRAB_YSIGN 1.0f\n#endif",
+      "variants": [
+        {
+          "if": "defined(BAKERY_VOLUME) && defined(GLASS_PRIVACY)",
+          "vertex": "blob_0_16_vertex.hlsl",
+          "fragment": "blob_0_16_fragment.hlsl",
+          "params": "params_0_4.txt",
+          "inputs": {
+            "0": "POSITION",
+            "1": "NORMAL",
+            "2": "TEXCOORD0",
+            "3": "COLOR"
+          },
+          "textures": {
+            "t0": "_NormalMap",
+            "t1": "_PatternTex",
+            "t2": "_GrahamGlassGrab",
+            "t3": "unity_SpecCube0",
+            "t4": "_Volume0",
+            "t5": "_Volume1",
+            "t6": "_Volume2"
+          },
+          "grab_screenpos": 1,
+          "patches": {
+            "vertex": [
+              [
+                "\\b_WorldSpaceCameraPos\\[",
+                "transpose(unity_ObjectToWorld)["
+              ],
+              [
+                "\\b_GrahamGlassGrab_TexelSize\\[",
+                "transpose(unity_WorldToObject)["
+              ],
+              [
+                "\\b_DirtColor\\[",
+                "transpose(unity_MatrixVP)["
+              ],
+              [
+                "_v50\\.y = -_v50\\.y;",
+                "_v50.y = GLASS_GRAB_YSIGN * _v50.y;"
+              ]
+            ],
+            "fragment": [
+              [
+                "\\(\\(gl_FrontFacing \\? 4294967295u : 0u\\) != 0u\\)",
+                "(dot(f_TEXCOORD3, _WorldSpaceCameraPos - f_TEXCOORD2) >= 0.0f)"
+              ]
+            ]
+          }
+        },
+        {
+          "if": "defined(BAKERY_VOLUME)",
+          "vertex": "blob_0_14_vertex.hlsl",
+          "fragment": "blob_0_14_fragment.hlsl",
+          "params": "params_0_2.txt",
+          "inputs": {
+            "0": "POSITION",
+            "1": "NORMAL",
+            "2": "TEXCOORD0",
+            "3": "COLOR"
+          },
+          "textures": {
+            "t0": "_NormalMap",
+            "t1": "_PatternTex",
+            "t2": "_GrahamGlassGrab",
+            "t3": "unity_SpecCube0",
+            "t4": "_Volume0",
+            "t5": "_Volume1",
+            "t6": "_Volume2"
+          },
+          "grab_screenpos": 1,
+          "patches": {
+            "vertex": [
+              [
+                "\\b_WorldSpaceCameraPos\\[",
+                "transpose(unity_ObjectToWorld)["
+              ],
+              [
+                "\\b_GrahamGlassGrab_TexelSize\\[",
+                "transpose(unity_WorldToObject)["
+              ],
+              [
+                "\\b_DirtColor\\[",
+                "transpose(unity_MatrixVP)["
+              ],
+              [
+                "_v50\\.y = -_v50\\.y;",
+                "_v50.y = GLASS_GRAB_YSIGN * _v50.y;"
+              ]
+            ],
+            "fragment": [
+              [
+                "\\(\\(gl_FrontFacing \\? 4294967295u : 0u\\) != 0u\\)",
+                "(dot(f_TEXCOORD3, _WorldSpaceCameraPos - f_TEXCOORD2) >= 0.0f)"
+              ]
+            ]
+          }
+        },
+        {
+          "vertex": "blob_0_12_vertex.hlsl",
+          "fragment": "blob_0_12_fragment.hlsl",
+          "params": "params_0_0.txt",
+          "inputs": {
+            "0": "POSITION",
+            "1": "NORMAL",
+            "2": "TEXCOORD0",
+            "3": "COLOR"
+          },
+          "textures": {
+            "t0": "_NormalMap",
+            "t1": "_PatternTex",
+            "t2": "_GrahamGlassGrab",
+            "t3": "unity_SpecCube0"
+          },
+          "grab_screenpos": 1,
+          "patches": {
+            "vertex": [
+              [
+                "\\b_WorldSpaceCameraPos\\[",
+                "transpose(unity_ObjectToWorld)["
+              ],
+              [
+                "\\bunity_SHAb\\[",
+                "transpose(unity_WorldToObject)["
+              ],
+              [
+                "\\bunity_SHC\\[",
+                "transpose(unity_MatrixVP)["
+              ],
+              [
+                "_v50\\.y = -_v50\\.y;",
+                "_v50.y = GLASS_GRAB_YSIGN * _v50.y;"
+              ]
+            ],
+            "fragment": [
+              [
+                "\\(\\(gl_FrontFacing \\? 4294967295u : 0u\\) != 0u\\)",
+                "(dot(f_TEXCOORD3, _WorldSpaceCameraPos - f_TEXCOORD2) >= 0.0f)"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

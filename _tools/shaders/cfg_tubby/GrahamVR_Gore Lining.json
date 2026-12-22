@@ -1,0 +1,20 @@
+{
+  "name": "GrahamVR/Gore Lining",
+  "dir": "GrahamVR_Gore Lining",
+  "out": "Assets/Shader/GrahamVR_Gore Lining.shader",
+  "tags": "\"Queue\"=\"Geometry+1\" \"RenderType\"=\"Opaque\"",
+  "passes": [
+    {
+      "prefix": "GoreLining",
+      "vertex": "blob_0_2_vertex.hlsl",
+      "fragment": "blob_0_2_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL"
+      },
+      "textures": {},
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend One Zero\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Front"
+    }
+  ]
+}

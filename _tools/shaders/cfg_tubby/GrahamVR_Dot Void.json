@@ -1,0 +1,17 @@
+{
+  "name": "GrahamVR/Dot Void",
+  "dir": "GrahamVR_Dot Void",
+  "out": "Assets/Shader/GrahamVR_Dot Void.shader",
+  "tags": "\"Queue\"=\"Background+1\" \"RenderType\"=\"Opaque\"",
+  "passes": [
+    {
+      "prefix": "DotVoid",
+      "vertex": "blob_0_4_vertex.hlsl",
+      "fragment": "blob_0_4_fragment.hlsl",
+      "params": "_tools/shaders/params_tubby/dotvoid_params.txt",
+      "inputs": {"0": "POSITION", "1": "NORMAL"},
+      "textures": [],
+      "state": "Blend One Zero\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Front"
+    }
+  ]
+}

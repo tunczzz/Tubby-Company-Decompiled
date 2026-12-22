@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c7de873c90375b52a6181715aecc438, type: 3}
+  m_Name: LaaLaaTwitcher Monster Gore
+  m_EditorClassIdentifier:
+  body: {fileID: 4300000, guid: f970d03bb704a0b4ba9e828be88cab25, type: 2}
+  cuts:
+  - rootBone: upperarm.L
+    limb: {fileID: 4300000, guid: b0ec2aff43e834a4cba1a719481d2fb4, type: 2}
+    stumpPos: {x: -0.03158132, y: 0.18153703, z: -0.04175396}
+    stumpDir: {x: 0.0038986895, y: 0.9998512, z: -0.016803624}
+    endPos: {x: -0.031679016, y: 0.026580531, z: -0.04131568}
+    endDir: {x: 9.2012766E-07, y: -1, z: -1.4335731E-06}
+    stumpRadius: 0.088031605
+    endRadius: 0.088031605
+    bindLocalRotation: {x: -0.008402726, y: 5.8637062E-05, z: -0.0019503726, w: 0.9999628}
+  - rootBone: upperarm.R
+    limb: {fileID: 4300000, guid: ba768e18d8c5ea64798ab88dc818c962, type: 2}
+    stumpPos: {x: 0.03162099, y: 0.18153542, z: -0.041838378}
+    stumpDir: {x: -0.0038989724, y: 0.99985117, z: -0.016805347}
+    endPos: {x: 0.031718645, y: 0.026580153, z: -0.04140002}
+    endDir: {x: -6.48733E-07, y: -1, z: 2.539015E-07}
+    stumpRadius: 0.08806571
+    endRadius: 0.08806571
+    bindLocalRotation: {x: -0.008402735, y: -5.859845E-05, z: 0.0019503683, w: 0.9999628}
+  - rootBone: thigh.L
+    limb: {fileID: 4300000, guid: b520f5cec807f574e90b29136949a167, type: 2}
+    stumpPos: {x: -0.1443408, y: -0.25159135, z: 0.039250948}
+    stumpDir: {x: -0.061489377, y: -0.97811884, z: 0.19875275}
+    endPos: {x: 0.0017503169, y: 0.15036596, z: 0.0019261407}
+    endDir: {x: -2.1519807E-07, y: -1, z: -1.5032969E-08}
+    stumpRadius: 0.101939425
+    endRadius: 0.10193943
+    bindLocalRotation: {x: 0.0061897133, y: 0.09973016, z: 0.9944954, w: 0.03153546}
+  - rootBone: thigh.R
+    limb: {fileID: 4300000, guid: a11cfd664efd6454a8d171733b4fdaeb, type: 2}
+    stumpPos: {x: 0.14544903, y: -0.28097957, z: 0.045595516}
+    stumpDir: {x: 0.06148909, y: -0.97811884, z: 0.1987528}
+    endPos: {x: -0.0010148461, y: 0.18044044, z: 0.0023053207}
+    endDir: {x: 3.4524394E-08, y: -1, z: -5.3266813E-08}
+    stumpRadius: 0.09705341
+    endRadius: 0.09705341
+    bindLocalRotation: {x: -0.006190143, y: 0.09973016, z: 0.99449545, w: -0.031535465}

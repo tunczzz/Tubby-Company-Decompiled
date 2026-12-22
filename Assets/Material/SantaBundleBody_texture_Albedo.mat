@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SantaBundleBody_texture_Albedo
+  m_Shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - BAKERY_LMSPEC
+  - BAKERY_SHNONLINEAR
+  - BAKERY_VOLUME
+  - _NORMALMAP
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: a414593cf11d78a4c94399d2aeef7c4e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: 18238449a1b600343b48d3e42eb759a3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Volume0:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Volume1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Volume2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _VolumeMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BAKERY_2SIDED: 2
+      _BAKERY_2SIDEDON: 0
+      _BAKERY_BICUBIC: 0
+      _BAKERY_LMSPEC: 1
+      _BAKERY_LMSPECOCCLUSION: 0
+      _BAKERY_MONOSH: 0
+      _BAKERY_PROBESHNONLINEAR: 0
+      _BAKERY_RNM: 0
+      _BAKERY_SH: 0
+      _BAKERY_SHNONLINEAR: 1
+      _BAKERY_TRIPLESH: 0
+      _BAKERY_VERTEXLM: 0
+      _BAKERY_VERTEXLMDIR: 0
+      _BAKERY_VERTEXLMMASK: 0
+      _BAKERY_VERTEXLMSH: 0
+      _BAKERY_VOLPUSHBYNORMAL: 0
+      _BAKERY_VOLROTATION: 0
+      _BAKERY_VOLROTATIONY: 0
+      _BAKERY_VOLUME: 1
+      _BumpScale: 1
+      _ColorMapStrength: 1
+      _CorruptionAmount: 0
+      _CorruptionBlackStrength: 1
+      _CorruptionEdgeWidth: 0.05
+      _CorruptionOn: 0
+      _CorruptionRedStrength: 3
+      _Cutoff: 0.5
+      _DetailNormalMapScale: 1
+      _DstBlend: 0
+      _GlossMapScale: 1
+      _Glossiness: 0.5
+      _GlossyReflections: 1
+      _Metallic: 0
+      _Mode: 0
+      _NYBaseGlow: 0.5
+      _NYBurstBrightness: 2.5
+      _NYBurstScale: 9
+      _NYBurstSpeed: 0.45
+      _NYFurDetail: 0.35
+      _NYPlayerTint: 0
+      _NYSparkleAmount: 0.14
+      _NYSparkleBrightness: 2.5
+      _NYSparkleDensity: 70
+      _NearFadeEnd: 0.04
+      _NearFadeOff: 0
+      _NearFadeStart: 0.12
+      _NebulaAmount: 1
+      _NebulaBrightness: 1
+      _NebulaDrift: 0.02
+      _NebulaFurDetail: 0.35
+      _NebulaOn: 0
+      _NebulaRimPower: 3
+      _NebulaScale: 6
+      _NebulaTint: 0.35
+      _NewYearOn: 0
+      _OcclusionStrength: 1
+      _Parallax: 0.02
+      _RGBSpeed: 1
+      _SmoothnessTextureChannel: 0
+      _SpecularHighlights: 1
+      _SrcBlend: 1
+      _StarBrightness: 3
+      _StarDensity: 170
+      _Twinkle: 2
+      _UVSec: 0
+      _VolumeNormalOffset: 0
+      _ZWrite: 1
+      _isRGB: 0
+    m_Colors:
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _CorruptionColor: {r: 1, g: 0, b: 0, a: 1}
+      _CorruptionDirection: {r: 0, g: 1, b: 0, a: 0}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _NYBase: {r: 0.008, g: 0.015, b: 0.06999998, a: 1}
+      _NYColorA: {r: 1, g: 0.96, b: 0.85, a: 1}
+      _NYColorB: {r: 1, g: 1, b: 1, a: 1}
+      _NYColorC: {r: 1, g: 0.9, b: 0.6, a: 1}
+      _NYColorD: {r: 0.85, g: 0.93, b: 1, a: 1}
+      _NYRim: {r: 0.1, g: 0.15, b: 0.45, a: 1}
+      _NYSparkle: {r: 1, g: 0.97, b: 0.88, a: 1}
+      _NebulaA: {r: 0.55, g: 0.12, b: 0.9, a: 1}
+      _NebulaB: {r: 0.1, g: 0.55, b: 1, a: 1}
+      _NebulaRim: {r: 0.3, g: 0.2, b: 0.65, a: 1}
+      _SpaceColor: {r: 0.015, g: 0.01, b: 0.049999982, a: 1}
+      _SpecOcclusionParams: {r: 10, g: -0.5, b: 0.8, a: 0}
+      _VolumeInvSize: {r: 1000001, g: 1000001, b: 1000001, a: 1}
+      _VolumeMin: {r: 0, g: 0, b: 0, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

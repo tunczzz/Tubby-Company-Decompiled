@@ -1,0 +1,49 @@
+{
+  "name": "GrahamVR/Gore Regrow",
+  "dir": "GrahamVR_Gore Regrow",
+  "out": "Assets/Shader/GrahamVR_Gore Regrow.shader",
+  "tags": "\"Queue\"=\"Geometry+31\" \"IgnoreProjector\"=\"True\" \"RenderType\"=\"Transparent\"",
+  "passes": [
+    {
+      "prefix": "GoreRegrow",
+      "vertex": "blob_0_8_vertex.hlsl",
+      "fragment": "blob_0_8_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL"
+      },
+      "textures": {
+        "t0": "_GoreNoiseTex",
+        "t2": "_Volume0",
+        "t3": "_Volume1",
+        "t4": "_Volume2"
+      },
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend SrcAlpha OneMinusSrcAlpha\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Back\n\t\t\tOffset -1, -1",
+      "patches": {
+        "vertex": [
+          [
+            "\\b_RegrowA\\[(\\d+)\\]",
+            "transpose(unity_WorldToObject)[\\1]"
+          ],
+          [
+            "\\b_LightColor0\\[(\\d+)\\]",
+            "transpose(unity_ObjectToWorld)[\\1]"
+          ],
+          [
+            "\\b_WorldSpaceLightPos0\\b",
+            "unity_SHAb"
+          ],
+          [
+            "\\b_WorldSpaceCameraPos\\b",
+            "unity_SHAg"
+          ],
+          [
+            "\\b_Time\\b",
+            "unity_SHAr"
+          ]
+        ]
+      }
+    }
+  ]
+}

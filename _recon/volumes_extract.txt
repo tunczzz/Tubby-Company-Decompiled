@@ -1,0 +1,6 @@
+{'name': 'Main Scene_BakeryVolume0', 'pathID': 502, 'file': 'sharedassets1.assets', 'w': 109, 'h': 46, 'd': 90, 'graphicsFormat': 48, 'mips': 1, 'bytes': 3610080, 'filter': 1, 'wrapU': 1, 'wrapV': 1, 'wrapW': 1, 'aniso': 1}
+{'name': 'Main Scene_BakeryVolume1', 'pathID': 503, 'file': 'sharedassets1.assets', 'w': 109, 'h': 46, 'd': 90, 'graphicsFormat': 48, 'mips': 1, 'bytes': 3610080, 'filter': 1, 'wrapU': 1, 'wrapV': 1, 'wrapW': 1, 'aniso': 1}
+{'name': 'Main Scene_BakeryVolume2', 'pathID': 504, 'file': 'sharedassets1.assets', 'w': 109, 'h': 46, 'd': 90, 'graphicsFormat': 48, 'mips': 1, 'bytes': 3610080, 'filter': 1, 'wrapU': 1, 'wrapV': 1, 'wrapW': 1, 'aniso': 1}
+{'name': 'BTM_BakeryVolume0', 'pathID': 181, 'file': 'sharedassets2.assets', 'w': 105, 'h': 83, 'd': 115, 'graphicsFormat': 48, 'mips': 1, 'bytes': 8017800, 'filter': 1, 'wrapU': 1, 'wrapV': 1, 'wrapW': 1, 'aniso': 1}
+{'name': 'BTM_BakeryVolume1', 'pathID': 182, 'file': 'sharedassets2.assets', 'w': 105, 'h': 83, 'd': 115, 'graphicsFormat': 48, 'mips': 1, 'bytes': 8017800, 'filter': 1, 'wrapU': 1, 'wrapV': 1, 'wrapW': 1, 'aniso': 1}
+{'name': 'BTM_BakeryVolume2', 'pathID': 183, 'file': 'sharedassets2.assets', 'w': 105, 'h': 83, 'd': 115, 'graphicsFormat': 48, 'mips': 1, 'bytes': 8017800, 'filter': 1, 'wrapU': 1, 'wrapV': 1, 'wrapW': 1, 'aniso': 1}

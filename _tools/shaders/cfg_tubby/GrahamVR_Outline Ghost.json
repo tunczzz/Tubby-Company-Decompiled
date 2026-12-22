@@ -1,0 +1,70 @@
+{
+  "name": "GrahamVR/Outline Ghost",
+  "dir": "GrahamVR_Outline Ghost",
+  "out": "Assets/Shader/GrahamVR_Outline Ghost.shader",
+  "tags": "\"Queue\"=\"Geometry+5\" \"RenderType\"=\"Opaque\"",
+  "passes": [
+    {
+      "prefix": "GhostOutline",
+      "state": "Blend One Zero\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Front",
+      "vertex": "blob_0_4_vertex.hlsl",
+      "fragment": "blob_0_4_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL"
+      },
+      "textures": [],
+      "header": "#define GhostOutline_frag_main() GhostOutline_frag_main_impl(i.pos)   // gl_FragCoord = SV_Position (dither)",
+      "patches": {
+        "vertex": [
+          [
+            "\\b_WorldSpaceCameraPos\\[(\\d)\\]",
+            "transpose(unity_ObjectToWorld)[\\1]"
+          ]
+        ],
+        "fragment": [
+          [
+            "void GhostOutline_frag_main\\(\\)\\s*\\{",
+            "void GhostOutline_frag_main_impl(float4 fragCoordIn)\n{\n    gl_FragCoord = fragCoordIn;"
+          ],
+          [
+            "\\bgl_FragCoord\\b",
+            "f_fragCoord"
+          ]
+        ]
+      }
+    },
+    {
+      "prefix": "GhostBody",
+      "state": "Blend One Zero\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Back",
+      "vertex": "blob_0_12_vertex.hlsl",
+      "fragment": "blob_0_12_fragment.hlsl",
+      "params": "params_0_8.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL"
+      },
+      "textures": [],
+      "header": "#define GhostBody_frag_main() GhostBody_frag_main_impl(i.pos)   // gl_FragCoord = SV_Position (dither)",
+      "patches": {
+        "vertex": [
+          [
+            "\\b_WorldSpaceCameraPos\\[(\\d)\\]",
+            "transpose(unity_ObjectToWorld)[\\1]"
+          ]
+        ],
+        "fragment": [
+          [
+            "void GhostBody_frag_main\\(\\)\\s*\\{",
+            "void GhostBody_frag_main_impl(float4 fragCoordIn)\n{\n    gl_FragCoord = fragCoordIn;"
+          ],
+          [
+            "\\bgl_FragCoord\\b",
+            "f_fragCoord"
+          ]
+        ]
+      }
+    }
+  ]
+}

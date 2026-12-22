@@ -1,0 +1,11 @@
+firstpass/RootMotion/FinalIK/FBIKChain.cs
+firstpass/RootMotion/FinalIK/Finger.cs
+firstpass/RootMotion/FinalIK/FingerRig.cs
+firstpass/RootMotion/FinalIK/FullBodyBipedIK.cs
+firstpass/RootMotion/FinalIK/GenericPoser.cs
+firstpass/RootMotion/FinalIK/Grounder.cs
+firstpass/RootMotion/FinalIK/GrounderBipedIK.cs
+firstpass/RootMotion/FinalIK/GrounderFBBIK.cs
+firstpass/RootMotion/FinalIK/GrounderIK.cs
+firstpass/RootMotion/FinalIK/GrounderQuadruped.cs
+firstpass/RootMotion/FinalIK/Grounding.cs

@@ -1,0 +1,95 @@
+Graham Company/Tubby Fur	Assets/Material/Antenna_Dipsy.mat
+Graham Company/Tubby Fur	Assets/Material/Antenna_LaaLaa.mat
+Graham Company/Tubby Fur	Assets/Material/Antenna_Po.mat
+Graham Company/Tubby Fur	Assets/Material/Antenna_TinkyWinky.mat
+GrahamVR/Away Panel	Assets/Material/AwayBar.mat
+GrahamVR/Away Panel	Assets/Material/AwayScreen.mat
+GrahamVR/BTM TV Screen	Assets/Material/BTM_LiveScreen.mat
+GrahamVR/Christmas Bulb	Assets/Material/Bulb Multicolour.mat
+GrahamVR/Merry Minty	Assets/Material/Candy_Minty_Frost.mat
+GrahamVR/Merry Minty	Assets/Material/Candy_Minty_Teal.mat
+GrahamVR/Christmas Glow	Assets/Material/Christmas Glow.mat
+GrahamVR/Christmas String	Assets/Material/Christmas String.mat
+Graham Company/Tubby Fur	Assets/Material/Crimson Virus.mat
+Graham Company/Tubby Fur	Assets/Material/Cyber Glitch.mat
+GrahamVR/BTM Sonar Marker	Assets/Material/EscapeOverlay.mat
+Graham Company/Tubby Fur	Assets/Material/Frostbite.mat
+Graham Company/Tubby Fur	Assets/Material/Frozen Blue.mat
+Graham Company/Tubby Fur	Assets/Material/Frozen Crystal.mat
+Graham Company/Tubby Fur	Assets/Material/Frozen Frosted.mat
+Graham Company/Tubby Fur	Assets/Material/Frozen Glaze.mat
+Graham Company/Tubby Fur	Assets/Material/Frozen Gold.mat
+Graham Company/Tubby Fur	Assets/Material/Frozen Green.mat
+Graham Company/Tubby Fur	Assets/Material/Frozen Red.mat
+Graham Company/Eyes	Assets/Material/GALAXY_EYE.mat
+Graham Company/Tubby Fur	Assets/Material/Golden Decay.mat
+GrahamVR/Gore Blood Drop	Assets/Material/Gore_BloodParticle.mat
+GrahamVR/Gore Flesh	Assets/Material/Gore_Insides.mat
+GrahamVR/Gore Flesh	Assets/Material/Gore_InsidesWall.mat
+GrahamVR/Gore Strand	Assets/Material/Gore_Strand.mat
+GrahamVR/Nametag	Assets/Material/Graham Nametag Picture.mat
+GrahamVR/Nametag	Assets/Material/Graham Nametag.mat
+Graham Company/Tubby Fur	Assets/Material/Graham.mat
+GrahamVR/Admin Panel Outline	Assets/Material/GrahamAdminPanelOutline.mat
+GrahamVR/Admin Panel Trail	Assets/Material/GrahamAdminPanelTrail.mat
+GrahamVR/Admin Panel UI	Assets/Material/GrahamAdminPanelUI.mat
+GrahamVR/Admin Panel Wireframe	Assets/Material/GrahamAdminPanelWireframe.mat
+GrahamVR/Glass	Assets/Material/Grapple Glass.mat
+GrahamVR/Hover Outline	Assets/Material/HoverOutline.mat
+Graham Company/Eyes	Assets/Material/ICE_EYE.mat
+GrahamVR/Graham's Ice Performance Shader	Assets/Material/ICE_SKIN.mat
+GrahamVR/Dot Void	Assets/Material/LauncherDotVoid.mat
+GrahamVR/Smoke Particle	Assets/Material/Mall Smoke.mat
+Graham Company/Tubby Fur	Assets/Material/Nebula.mat
+Graham Company/Tubby Fur	Assets/Material/New Year.mat
+Graham Company/Eyes	Assets/Material/Normal_EYE.mat
+GrahamVR/ParallaxLight	Assets/Material/Paralax 1.mat
+GrahamVR/ParallaxLight	Assets/Material/Paralax.mat
+GrahamVR/ParallaxLight	Assets/Material/ParalaxYellow.mat
+GrahamVR/Present	Assets/Material/Present_CandyCane_Paper.mat
+GrahamVR/Present	Assets/Material/Present_CandyCane_Ribbon.mat
+GrahamVR/Present	Assets/Material/Present_ClassicRed_Paper.mat
+GrahamVR/Present	Assets/Material/Present_ClassicRed_Ribbon.mat
+GrahamVR/Present	Assets/Material/Present_Doodles_Paper.mat
+GrahamVR/Present	Assets/Material/Present_Doodles_Ribbon.mat
+GrahamVR/Present	Assets/Material/Present_FrostyBlue_Paper.mat
+GrahamVR/Present	Assets/Material/Present_FrostyBlue_Ribbon.mat
+GrahamVR/Present	Assets/Material/Present_GoldRush_Paper.mat
+GrahamVR/Present	Assets/Material/Present_GoldRush_Ribbon.mat
+GrahamVR/Present	Assets/Material/Present_MidnightStars_Ribbon.mat
+GrahamVR/Present	Assets/Material/Present_MintStripe_Paper.mat
+GrahamVR/Present	Assets/Material/Present_MintStripe_Ribbon.mat
+GrahamVR/Present	Assets/Material/Present_OrangeDoodle_Paper.mat
+GrahamVR/Present	Assets/Material/Present_OrangeDoodle_Ribbon.mat
+GrahamVR/Present	Assets/Material/Present_PineGreen_Paper.mat
+GrahamVR/Present	Assets/Material/Present_PineGreen_Ribbon.mat
+GrahamVR/Present	Assets/Material/Present_PinkSnow_Paper.mat
+GrahamVR/Present	Assets/Material/Present_PinkSnow_Ribbon.mat
+GrahamVR/Present	Assets/Material/Present_PurpleFlakes_Paper.mat
+GrahamVR/Present	Assets/Material/Present_PurpleFlakes_Ribbon.mat
+GrahamVR/Present	Assets/Material/Present_SilverPlain_Paper.mat
+GrahamVR/Present	Assets/Material/Present_SilverPlain_Ribbon.mat
+Graham Company/Eyes	Assets/Material/RED_EYE 1.mat
+Graham Company/Eyes	Assets/Material/RED_EYE.mat
+Graham Company/Tubby Fur	Assets/Material/Shadow Plague.mat
+GrahamVR/HollowWall	Assets/Material/Sky.mat
+Graham Company/Tubby Fur	Assets/Material/StellaBody.mat
+Graham Company/Tubby Fur	Assets/Material/StellaClothes.mat
+Graham Company/Tubby Fur	Assets/Material/Toxic Meltdown.mat
+GrahamVR/Outline Ghost	Assets/Material/TubbyOutlineGhost.mat
+Graham Company/Eyes	Assets/Material/VIP_EYE.mat
+Graham Company/Tubby Fur	Assets/Material/VIP_SKIN.mat
+Graham Company/Tubby Fur	Assets/Material/Void Walker.mat
+Graham Company/AnotherWaterShader	Assets/Material/Water.mat
+GrahamVR/Window Glass	Assets/Material/WindowGlass VIP.mat
+GrahamVR/Window Glass	Assets/Material/WindowGlass.mat
+Graham Company/Tubby Fur	Assets/Material/XMAS_SKIN.mat
+GrahamVR/Zero Point	Assets/Material/Zero Point Particles.mat
+GrahamVR/Gore Regrow	Assets/Resources/gore/GoreRegrow.mat
+GrahamVR/Gore Regrow Bone	Assets/Resources/gore/GoreRegrowBone.mat
+GrahamVR/Monster Blood Soak	Assets/Resources/gore/MonsterBloodSoak.mat
+GrahamVR/ScreenFade	Assets/Resources/GrahamScreenFade.mat
+scene BTM: rendered from Main Camera at (1.65, 31.21, -19.21)
+scene Loading: rendered from Main Camera at (0.00, 1.28, 0.00)
+scene Main Scene: rendered from Main Camera at (-13.10, 4.33, 54.37)
+materials rendered: 91

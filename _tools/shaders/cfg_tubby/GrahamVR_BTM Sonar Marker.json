@@ -1,0 +1,21 @@
+{
+  "name": "GrahamVR/BTM Sonar Marker",
+  "dir": "GrahamVR_BTM Sonar Marker",
+  "out": "Assets/Shader/GrahamVR_BTM Sonar Marker.shader",
+  "tags": "\"Queue\"=\"Overlay+10\" \"RenderType\"=\"Transparent\" \"IgnoreProjector\"=\"True\"",
+  "lod": 0,
+  "passes": [
+    {
+      "prefix": "SonarMarker",
+      "vertex": "blob_0_2_vertex.hlsl",
+      "fragment": "blob_0_2_fragment.hlsl",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL"
+      },
+      "textures": [],
+      "state": "Blend SrcAlpha One\n\t\t\tZWrite Off\n\t\t\tZTest Always\n\t\t\tCull Off",
+      "params": "_tools/shaders/params_tubby/sonar_params.txt"
+    }
+  ]
+}

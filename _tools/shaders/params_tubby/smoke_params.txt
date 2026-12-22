@@ -1,0 +1,15 @@
+cbuffer VS size=240
+  @0     _WorldSpaceCameraPos  float3
+  @16    unity_ObjectToWorld  float4x4
+  @80    unity_MatrixVP  float4x4
+  @144   _MainTex_ST  float4
+  @160   _LitColor  float4
+  @176   _ShadeColor  float4
+  @192   _LitTop  float
+  @196   _LitBottom  float
+  @200   _Scatter  float
+  @204   _ScatterPower  float
+  @208   _NearFade  float
+  @224   _LightDir  float4
+cbuffer PS size=4
+  @0     _Occlusion  float

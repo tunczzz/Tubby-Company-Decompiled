@@ -1,0 +1,15 @@
+firstpass/RootMotion/FinalIK/HandPoser.cs
+firstpass/RootMotion/FinalIK/HitReaction.cs
+firstpass/RootMotion/FinalIK/HitReactionVRIK.cs
+firstpass/RootMotion/FinalIK/IKConstraintBend.cs
+firstpass/RootMotion/FinalIK/IKEffector.cs
+firstpass/RootMotion/FinalIK/IKMapping.cs
+firstpass/RootMotion/FinalIK/IKMappingBone.cs
+firstpass/RootMotion/FinalIK/IKMappingLimb.cs
+firstpass/RootMotion/FinalIK/IKMappingSpine.cs
+firstpass/RootMotion/FinalIK/IKSolverAim.cs
+firstpass/RootMotion/FinalIK/IKSolverCCD.cs
+firstpass/RootMotion/FinalIK/IKSolverFABRIK.cs
+firstpass/RootMotion/FinalIK/IKSolverFABRIKRoot.cs
+firstpass/RootMotion/FinalIK/IKSolverFullBody.cs
+firstpass/RootMotion/FinalIK/IKSolverFullBodyBiped.cs

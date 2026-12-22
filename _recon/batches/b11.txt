@@ -1,0 +1,6 @@
+Assets/Scripts/Assembly-CSharp/GrahamVR/Admin/Modules/PanelSettingsModule.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Admin/Modules/PointerSettingsModule.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Admin/Modules/LookSettingsModule.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Admin/Modules/SoundSettingsModule.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Bots/GrahamVRMonsterGoreData.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Admin/GrahamVRAdminPanel.cs

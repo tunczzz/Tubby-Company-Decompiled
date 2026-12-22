@@ -1,0 +1,50 @@
+{
+  "name": "GrahamVR/Gore Flesh",
+  "dir": "GrahamVR_Gore Flesh",
+  "out": "Assets/Shader/GrahamVR_Gore Flesh.shader",
+  "tags": "\"Queue\"=\"Geometry+2\" \"RenderType\"=\"Opaque\"",
+  "passes": [
+    {
+      "prefix": "GoreFlesh",
+      "vertex": "blob_0_8_vertex.hlsl",
+      "fragment": "blob_0_8_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL",
+        "2": "TANGENT",
+        "3": "COLOR",
+        "4": "TEXCOORD0"
+      },
+      "textures": {
+        "t0": "_BumpMap",
+        "t1": "_MainTex",
+        "t2": "_GoreNoiseTex",
+        "t6": "_Volume0",
+        "t7": "_Volume1",
+        "t8": "_Volume2"
+      },
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend One Zero\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Off",
+      "patches": {
+        "vertex": [
+          [
+            "\\b_Bright\\[(\\d+)\\]",
+            "transpose(unity_ObjectToWorld)[\\1]"
+          ],
+          [
+            "\\b_LightColor0\\b",
+            "unity_SHAb"
+          ],
+          [
+            "\\b_WorldSpaceLightPos0\\b",
+            "unity_SHAg"
+          ],
+          [
+            "\\b_WorldSpaceCameraPos\\b",
+            "unity_SHAr"
+          ]
+        ]
+      }
+    }
+  ]
+}

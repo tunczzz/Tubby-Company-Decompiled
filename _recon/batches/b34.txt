@@ -1,0 +1,13 @@
+Assets/Scripts/Assembly-CSharp/GrahamVR/Bots/GrahamVRAi.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Bots/GrahamVRMonsterDeathView.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Scrap/GrahamVRScrapRecycler.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/BTM/GrahamVRBtmMonsterAbilities.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Scrap/GrahamVRToyForklift.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/BTM/GrahamVRBtmStatusTv.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Bots/GrahamVRMonsterSoak.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Scrap/GrahamVRScrapWallet.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/BTM/GrahamVRBtmForkliftHazard.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Bots/GrahamVRMonsterAura.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/BTM/BtmLocalFreeze.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/BTM/GrahamVRBtmCorpseSink.cs
+Assets/Scripts/Assembly-CSharp/GrahamVR/Scrap/GrahamVRScrap.cs

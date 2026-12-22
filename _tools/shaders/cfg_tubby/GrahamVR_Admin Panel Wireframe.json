@@ -1,0 +1,37 @@
+{
+  "name": "GrahamVR/Admin Panel Wireframe",
+  "dir": "GrahamVR_Admin Panel Wireframe",
+  "out": "Assets/Shader/GrahamVR_Admin Panel Wireframe.shader",
+  "tags": "\"IgnoreProjector\"=\"True\" \"Queue\"=\"Transparent+20\" \"RenderType\"=\"Transparent\"",
+  "passes": [
+    {
+      "prefix": "AdminWire",
+      "state": "Blend One One\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull [_Cull]",
+      "vertex": "blob_0_2_vertex.hlsl",
+      "fragment": "blob_0_2_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL",
+        "2": "COLOR"
+      },
+      "textures": [],
+      "patches": {
+        "vertex": [
+          [
+            "\\b_Time\\[(\\d)\\]",
+            "transpose(unity_ObjectToWorld)[\\1]"
+          ],
+          [
+            "\\b_ColorC\\[(\\d)\\]",
+            "transpose(unity_WorldToObject)[\\1]"
+          ],
+          [
+            "\\b_Fade\\[(\\d)\\]",
+            "transpose(unity_MatrixVP)[\\1]"
+          ]
+        ]
+      }
+    }
+  ]
+}

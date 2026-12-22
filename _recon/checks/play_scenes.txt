@@ -1,0 +1,11 @@
+Assets/TUBBY_PROJECT/Scenes/BTM.unity: played 8s, active scene now 'BTM', 3 errors (3 distinct)
+       1x NullReferenceException: Object reference not set to an instance of an object  @ GrahamVR.Bots.GrahamVRKill.Listen () (at Assets/Scripts/Assembly-CSharp/GrahamVR/Bots/GrahamVRKill.cs:1013)
+       1x NullReferenceException: Object reference not set to an instance of an object  @ GrahamVR.Bots.GrahamVRMonsterGore.Listen () (at Assets/Scripts/Assembly-CSharp/GrahamVR/Bots/GrahamVRMonsterGore.cs:737)
+       1x ArgumentNullException: Value cannot be null.
+ Parameter name: objectToRemove  @ UnityEditor.XR.Management.XRGeneralSettingsUpgrade.UpgradeSettingsToPerBuildTarget (System.String path) (at ./Library/PackageCache/com.unity.xr.management@e3a3882b360a/Editor/XRGeneralSettingsUpgrade.cs:25)
+Assets/TUBBY_PROJECT/Scenes/Loading.unity: played 8s, active scene now 'Loading', 2 errors (2 distinct)
+       1x NullReferenceException: Object reference not set to an instance of an object  @ GrahamVR.Bots.GrahamVRKill.Listen () (at Assets/Scripts/Assembly-CSharp/GrahamVR/Bots/GrahamVRKill.cs:1013)
+       1x NullReferenceException: Object reference not set to an instance of an object  @ GrahamVR.Bots.GrahamVRMonsterGore.Listen () (at Assets/Scripts/Assembly-CSharp/GrahamVR/Bots/GrahamVRMonsterGore.cs:737)
+Assets/TUBBY_PROJECT/Scenes/Main Scene.unity: played 8s, active scene now 'Main Scene', 2 errors (2 distinct)
+       1x NullReferenceException: Object reference not set to an instance of an object  @ GrahamVR.Bots.GrahamVRKill.Listen () (at Assets/Scripts/Assembly-CSharp/GrahamVR/Bots/GrahamVRKill.cs:1013)
+       1x NullReferenceException: Object reference not set to an instance of an object  @ GrahamVR.Bots.GrahamVRMonsterGore.Listen () (at Assets/Scripts/Assembly-CSharp/GrahamVR/Bots/GrahamVRMonsterGore.cs:737)

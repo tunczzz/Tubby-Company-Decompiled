@@ -1,0 +1,11 @@
+firstpass/RootMotion/FinalIK/IKSolverHeuristic.cs
+firstpass/RootMotion/FinalIK/IKSolverLeg.cs
+firstpass/RootMotion/FinalIK/IKSolverLimb.cs
+firstpass/RootMotion/FinalIK/IKSolverLookAt.cs
+firstpass/RootMotion/FinalIK/IKSolverTrigonometric.cs
+firstpass/RootMotion/FinalIK/Inertia.cs
+firstpass/RootMotion/FinalIK/InteractionEffector.cs
+firstpass/RootMotion/FinalIK/InteractionLookAt.cs
+firstpass/RootMotion/FinalIK/InteractionObject.cs
+firstpass/RootMotion/FinalIK/InteractionSystem.cs
+firstpass/RootMotion/FinalIK/InteractionTarget.cs

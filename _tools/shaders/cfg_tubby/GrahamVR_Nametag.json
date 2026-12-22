@@ -1,0 +1,34 @@
+{
+  "name": "GrahamVR/Nametag",
+  "dir": "GrahamVR_Nametag",
+  "out": "Assets/Shader/GrahamVR_Nametag.shader",
+  "tags": "\"Queue\"=\"Transparent-10\" \"IgnoreProjector\"=\"True\" \"RenderType\"=\"Transparent\"",
+  "passes": [
+    {
+      "prefix": "Nametag",
+      "vertex": "blob_0_4_vertex.hlsl",
+      "fragment": "blob_0_4_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "TEXCOORD0"
+      },
+      "textures": {
+        "t0": "_MainTex"
+      },
+      "state": "Blend SrcAlpha OneMinusSrcAlpha\n\t\t\tZWrite Off\n\t\t\tZTest LEqual\n\t\t\tCull Off",
+      "patches": {
+        "vertex": [
+          [
+            "\\b_FillTop\\[(\\d+)\\]",
+            "transpose(unity_ObjectToWorld)[\\1]"
+          ],
+          [
+            "\\b_Rect\\[(\\d+)\\]",
+            "transpose(unity_MatrixVP)[\\1]"
+          ]
+        ]
+      }
+    }
+  ]
+}

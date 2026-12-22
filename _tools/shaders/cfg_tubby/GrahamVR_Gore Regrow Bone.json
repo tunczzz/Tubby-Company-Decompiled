@@ -1,0 +1,50 @@
+{
+  "name": "GrahamVR/Gore Regrow Bone",
+  "dir": "GrahamVR_Gore Regrow Bone",
+  "out": "Assets/Shader/GrahamVR_Gore Regrow Bone.shader",
+  "tags": "\"Queue\"=\"Geometry\" \"RenderType\"=\"Opaque\"",
+  "passes": [
+    {
+      "prefix": "GoreRegrowBone",
+      "vertex": "blob_0_8_vertex.hlsl",
+      "fragment": "blob_0_8_fragment.hlsl",
+      "params": "params_0_0.txt",
+      "inputs": {
+        "0": "POSITION",
+        "1": "NORMAL",
+        "2": "TEXCOORD0"
+      },
+      "textures": {
+        "t0": "_GoreNoiseTex",
+        "t2": "_Volume0",
+        "t3": "_Volume1",
+        "t4": "_Volume2"
+      },
+      "state": "Tags { \"LightMode\"=\"ForwardBase\" }\n\t\t\tBlend One Zero\n\t\t\tZWrite On\n\t\t\tZTest LEqual\n\t\t\tCull Back",
+      "patches": {
+        "vertex": [
+          [
+            "\\b_Cartilage\\[(\\d+)\\]",
+            "transpose(unity_WorldToObject)[\\1]"
+          ],
+          [
+            "\\b_LightColor0\\[(\\d+)\\]",
+            "transpose(unity_ObjectToWorld)[\\1]"
+          ],
+          [
+            "\\b_WorldSpaceLightPos0\\b",
+            "unity_SHAb"
+          ],
+          [
+            "\\b_WorldSpaceCameraPos\\b",
+            "unity_SHAg"
+          ],
+          [
+            "\\b_Time\\b",
+            "unity_SHAr"
+          ]
+        ]
+      }
+    }
+  ]
+}

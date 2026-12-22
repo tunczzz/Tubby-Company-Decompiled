@@ -1,0 +1,167 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: p
+  m_Shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - BAKERY_LMSPEC
+  - BAKERY_SHNONLINEAR
+  - BAKERY_VOLUME
+  - _GLOSSYREFLECTIONS_OFF
+  - _METALLICGLOSSMAP
+  - _NORMALMAP
+  m_InvalidKeywords:
+  - _METALLICSPECGLOSSMAP
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: a80f7b1926d908d4b812d04d9ca5906e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MainTex:
+        m_Texture: {fileID: 2800000, guid: e7b1d318e73d0a0408173846adb5bbe2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MetallicGlossMap:
+        m_Texture: {fileID: 2800000, guid: 368310e5eb5eed84c9bc65e3295f992b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Volume0:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Volume1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Volume2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _VolumeMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AlphaClip: 0
+      _AlphaCutoff: 0.5
+      _BAKERY_2SIDED: 2
+      _BAKERY_2SIDEDON: 0
+      _BAKERY_BICUBIC: 0
+      _BAKERY_LMSPEC: 1
+      _BAKERY_LMSPECOCCLUSION: 0
+      _BAKERY_MONOSH: 0
+      _BAKERY_PROBESHNONLINEAR: 0
+      _BAKERY_RNM: 0
+      _BAKERY_SH: 0
+      _BAKERY_SHNONLINEAR: 1
+      _BAKERY_TRIPLESH: 0
+      _BAKERY_VERTEXLM: 0
+      _BAKERY_VERTEXLMDIR: 0
+      _BAKERY_VERTEXLMMASK: 0
+      _BAKERY_VERTEXLMSH: 0
+      _BAKERY_VOLPUSHBYNORMAL: 0
+      _BAKERY_VOLROTATION: 0
+      _BAKERY_VOLROTATIONY: 0
+      _BAKERY_VOLUME: 1
+      _BakedMutiplier: 1
+      _Blend: 0
+      _BlendDst: 0
+      _BlendSrc: 1
+      _BumpScale: 1
+      _ClearCoatMask: 0
+      _ClearCoatSmoothness: 0
+      _Cull: 2
+      _Cutoff: 0.5
+      _DetailAlbedoMapScale: 1
+      _DetailNormalMapScale: 1
+      _Details: 0
+      _DstBlend: 0
+      _Emission: 0
+      _EmissionFalloff: 1
+      _EnvironmentReflections: 1
+      _GlossMapScale: 0.6
+      _Glossiness: 0
+      _GlossyReflections: 0
+      _HeightmapEnabled: 0
+      _MapType: 1
+      _MaxSamples: 16
+      _Metallic: 0
+      _MinSamples: 8
+      _Mode: 0
+      _MonoSHAdjustment: 1
+      _MonoSHEnabled: 0
+      _NonLinearLightProbeSH: 0
+      _Normals: 1
+      _OcclusionStrength: 1
+      _Parallax: 0.005
+      _ParallaxScale: 0.02
+      _QuestParallaxEnabled: 0
+      _QueueOffset: 0
+      _ReceiveShadows: 1
+      _RefPlane: 0
+      _SSROff: 0
+      _SSRTemporalMul: 1
+      _SidewallSteps: 2
+      _Smoothness: 0.693
+      _SmoothnessTextureChannel: 0
+      _SpecularHighlights: 1
+      _SrcBlend: 1
+      _Surface: 0
+      _UVSec: 0
+      _UseFalloffInBake: 1
+      _VolumeNormalOffset: 0
+      _WorkflowMode: 1
+      _ZWrite: 1
+    m_Colors:
+      _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+      _SpecOcclusionParams: {r: 10, g: -0.5, b: 0.8, a: 0}
+      _VolumeInvSize: {r: 1000001, g: 1000001, b: 1000001, a: 1}
+      _VolumeMin: {r: 0, g: 0, b: 0, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0
