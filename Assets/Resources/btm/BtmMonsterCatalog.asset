@@ -28,8 +28,8 @@ MonoBehaviour:
     reach: NORMAL
     speed: 3.5 M/S WALK
     render: {fileID: 2800000, guid: 8db48dc6ac63c6a4e9a1b005d13888b4, type: 3}
-    model: {fileID: 1709254077376921, guid: e421d07643b3d404895dd46b2bdfac3d, type: 2}
-    prefab: {fileID: 1709254077376921, guid: 19ed1c826bb2b1d4c819bff144470e77, type: 2}
+    model: {fileID: 1709254077376921, guid: e421d07643b3d404895dd46b2bdfac3d, type: 3}
+    prefab: {fileID: 1709254077376921, guid: 19ed1c826bb2b1d4c819bff144470e77, type: 3}
     walkSpeed: 3.5
     reachMultiplier: 1
     pullMultiplier: 1
@@ -50,8 +50,8 @@ MonoBehaviour:
     reach: NORMAL
     speed: 4.2 M/S WALK
     render: {fileID: 2800000, guid: 05c6ccc58cab9fd45af69c486c9fe33d, type: 3}
-    model: {fileID: 1709254077376921, guid: 0cb8531ef87657943878a120551ffd53, type: 2}
-    prefab: {fileID: 1709254077376921, guid: b2a608da94d64184583e954b4d877c96, type: 2}
+    model: {fileID: 1709254077376921, guid: 0cb8531ef87657943878a120551ffd53, type: 3}
+    prefab: {fileID: 1709254077376921, guid: b2a608da94d64184583e954b4d877c96, type: 3}
     walkSpeed: 4.2
     reachMultiplier: 1
     pullMultiplier: 1
@@ -72,8 +72,8 @@ MonoBehaviour:
     reach: LONG
     speed: 3.2 M/S
     render: {fileID: 2800000, guid: 8462605cf4707b94e8743e5fe11cf35f, type: 3}
-    model: {fileID: 1709254077376921, guid: 14a7bddff79edb241ab0b3e5f29ca6ed, type: 2}
-    prefab: {fileID: 1709254077376921, guid: af36e41ece938984290cbb32798e0dbf, type: 2}
+    model: {fileID: 1709254077376921, guid: 14a7bddff79edb241ab0b3e5f29ca6ed, type: 3}
+    prefab: {fileID: 1709254077376921, guid: af36e41ece938984290cbb32798e0dbf, type: 3}
     walkSpeed: 3.2
     reachMultiplier: 1.4
     pullMultiplier: 0.85
@@ -94,8 +94,8 @@ MonoBehaviour:
     reach: NORMAL
     speed: 2.8 M/S WALK
     render: {fileID: 2800000, guid: 46e84723e405cd1499abdd1c4a463c76, type: 3}
-    model: {fileID: 1709254077376921, guid: e37afa60771cd374da7e429313fde1fb, type: 2}
-    prefab: {fileID: 1709254077376921, guid: c5eec118d8346d946baf2ff8db70ddda, type: 2}
+    model: {fileID: 1709254077376921, guid: e37afa60771cd374da7e429313fde1fb, type: 3}
+    prefab: {fileID: 1709254077376921, guid: c5eec118d8346d946baf2ff8db70ddda, type: 3}
     walkSpeed: 2.8
     reachMultiplier: 1.1
     pullMultiplier: 0.9
@@ -116,8 +116,8 @@ MonoBehaviour:
     reach: VERY LONG
     speed: 3.6 M/S
     render: {fileID: 2800000, guid: dae47af2d4ac75249aeab18b59038223, type: 3}
-    model: {fileID: 1709254077376921, guid: df81d05ed7d31db48b397770fe3df863, type: 2}
-    prefab: {fileID: 1709254077376921, guid: b557eff3249de5e4d9ea4fe363d5c0fd, type: 2}
+    model: {fileID: 1709254077376921, guid: df81d05ed7d31db48b397770fe3df863, type: 3}
+    prefab: {fileID: 1709254077376921, guid: b557eff3249de5e4d9ea4fe363d5c0fd, type: 3}
     walkSpeed: 3.6
     reachMultiplier: 2
     pullMultiplier: 0.5

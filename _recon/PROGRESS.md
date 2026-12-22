@@ -171,10 +171,15 @@ None since 2026-12-22. Photon, LIV, Bakery, Final IK, Smooth Sync, NativeGallery
 - 8,775 of 8,775 add-on methods translated (batches r01-r13, g01, g02); all stub DLLs replaced by source, 0 references left on them.
 - Unity 6000.0.77f1 batch compile: 0 `error CS` in every assembly. Missing scripts: 3, the same ones AssetRipper's export already had.
 - Tested outside Unity: Photon NonAllocDictionary / Pool (15.6M checks), MessagePack round trips. Everything else is only compiled and compared.
-- **NOT verified yet:** play mode with the translated SDKs, lighting, leg stepping, PC controls hands-on. The run was stopped twice by
-  the memory watchdog (`_tools/run_unity.py`; under 1 GB free on this PC). Run it with about 8 GB free:
-  `python -I _tools/run_unity.py play -executeMethod TubbyPCTest.RebuildChecks.PlayAllScenes`
-  It stays offline (no live backend), writes `_recon/checks/play_scenes.txt` (errors, lightmaps, leg movement) and pictures in `_recon/checks/shots`.
+- **Play mode, all 3 scenes, offline (no live backend):** results in `_recon/checks/play_scenes*.txt`.
+  - Lighting: BTM 6 lightmaps on 262 renderers, Main Scene 3 on 502, light volumes active. Before this, no baked lightmap loaded at all:
+    the scenes pointed at the textures with `type: 2` instead of `type: 3`. `_tools/check_ref_types.py --fix` repaired 95 such references.
+  - Legs: over an 8.1 m scripted walk each foot travelled 7.3-9.1 m, lifted about 0.1 m and was planted 63-80% of the time.
+  - Remaining errors: `lck_core` (LIV camera) and `opus_egpv` (voice) are Quest-only native libraries with no PC version, so recording
+    and voice cannot run in the PC editor. BTM also logs "Cannot send messages when not connected" 4 times before the test goes offline.
+- **NOT verified:** PC controls used by hand (the test moves the player by script), online rooms, voice, login, purchases, LIV recording,
+  anything on a headset, and a side-by-side look against the shipped game.
+- Rerun one scene: `PLAY_SCENE=BTM python -I _tools/run_unity.py play -executeMethod TubbyPCTest.RebuildChecks.PlayAllScenes`
 
 ### `RECON:` notes in the translated SDKs (27)
 | File | Line | Note |

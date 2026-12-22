@@ -66,15 +66,15 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _Volume0:
-        m_Texture: {fileID: 11700000, guid: ab19b29bb42692247b0ccb18e608344b, type: 3}
+        m_Texture: {fileID: 11700000, guid: ab19b29bb42692247b0ccb18e608344b, type: 2}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _Volume1:
-        m_Texture: {fileID: 11700000, guid: 2f2f42a96e090a94186c0ec48727f761, type: 3}
+        m_Texture: {fileID: 11700000, guid: 2f2f42a96e090a94186c0ec48727f761, type: 2}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _Volume2:
-        m_Texture: {fileID: 11700000, guid: 50fd29b6d12c5604cbd19a9e215dfd4f, type: 3}
+        m_Texture: {fileID: 11700000, guid: 50fd29b6d12c5604cbd19a9e215dfd4f, type: 2}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _VolumeMask:

@@ -212,7 +212,7 @@ MonoBehaviour:
   MaxSpeed: 0.1
   Destruction: {fileID: 198985305603660343}
   EngineTrail: {fileID: 1730242686860875}
-  BulletPrefab: {fileID: 1709254077376921, guid: 3f8189b8389442b4ba1cc7029a310e2a, type: 2}
+  BulletPrefab: {fileID: 1709254077376921, guid: 3f8189b8389442b4ba1cc7029a310e2a, type: 3}
 --- !u!136 &136709867586078768
 CapsuleCollider:
   serializedVersion: 2

@@ -136,7 +136,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 06bfff2ffbe50a618b96d4ea74fe5900, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  firePrefab: {fileID: 1709254077376921, guid: 671ee41acf39d8b4cb128c5f0a7e9b05, type: 2}
+  firePrefab: {fileID: 1709254077376921, guid: 671ee41acf39d8b4cb128c5f0a7e9b05, type: 3}
   velocityThreshold: 7
   collisionLayer:
     serializedVersion: 2

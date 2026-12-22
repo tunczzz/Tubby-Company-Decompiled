@@ -485836,9 +485836,9 @@ MonoBehaviour:
   firstLightIsAlwaysAlpha: 0
   denoise: 0
   isGlobal: 1
-  bakedTexture0: {fileID: 11700000, guid: ab19b29bb42692247b0ccb18e608344b, type: 3}
-  bakedTexture1: {fileID: 11700000, guid: 2f2f42a96e090a94186c0ec48727f761, type: 3}
-  bakedTexture2: {fileID: 11700000, guid: 50fd29b6d12c5604cbd19a9e215dfd4f, type: 3}
+  bakedTexture0: {fileID: 11700000, guid: ab19b29bb42692247b0ccb18e608344b, type: 2}
+  bakedTexture1: {fileID: 11700000, guid: 2f2f42a96e090a94186c0ec48727f761, type: 2}
+  bakedTexture2: {fileID: 11700000, guid: 50fd29b6d12c5604cbd19a9e215dfd4f, type: 2}
   bakedTexture3: {fileID: 0}
   bakedMask: {fileID: 0}
   supportRotationAfterBake: 0
@@ -535560,14 +535560,14 @@ MonoBehaviour:
   - {fileID: 0}
   bakedRenderersTerrain: []
   maps:
-  - {fileID: 2800000, guid: 966af6b1cb8a75647801b8143b9bac05, type: 2}
-  - {fileID: 2800000, guid: cba1b72f10af55f408163fd905c5261c, type: 2}
-  - {fileID: 2800000, guid: 631575e72dee13e4686b2a7f18274cbf, type: 2}
+  - {fileID: 2800000, guid: 966af6b1cb8a75647801b8143b9bac05, type: 3}
+  - {fileID: 2800000, guid: cba1b72f10af55f408163fd905c5261c, type: 3}
+  - {fileID: 2800000, guid: 631575e72dee13e4686b2a7f18274cbf, type: 3}
   masks: []
   dirMaps:
-  - {fileID: 2800000, guid: 8d3c62cf6057fa943a4b4993443cb03c, type: 2}
-  - {fileID: 2800000, guid: 767608d4296a4094a8c2a3a23bf50fb7, type: 2}
-  - {fileID: 2800000, guid: 538901987614ae749a9ffe76032ed87d, type: 2}
+  - {fileID: 2800000, guid: 8d3c62cf6057fa943a4b4993443cb03c, type: 3}
+  - {fileID: 2800000, guid: 767608d4296a4094a8c2a3a23bf50fb7, type: 3}
+  - {fileID: 2800000, guid: 538901987614ae749a9ffe76032ed87d, type: 3}
   rnmMaps0: []
   rnmMaps1: []
   rnmMaps2: []
@@ -586169,8 +586169,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f5c468da358712be48ade1f7d8846de3, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  tabletPrefab: {fileID: 1709254077376921, guid: 852bdfac84ddea043b790857e87d25a3, type: 2}
-  serviceHelperPrefab: {fileID: 1709254077376921, guid: 263fa800326e85d44a59d0354b1d6baa, type: 2}
+  tabletPrefab: {fileID: 1709254077376921, guid: 852bdfac84ddea043b790857e87d25a3, type: 3}
+  serviceHelperPrefab: {fileID: 1709254077376921, guid: 263fa800326e85d44a59d0354b1d6baa, type: 3}
   tablet: {fileID: 0}
   head: {fileID: 0}
   side: 1

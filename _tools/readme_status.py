@@ -4,7 +4,7 @@ update them when a phase moves. usage: python -I _tools/readme_status.py"""
 import json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # phase: (weight %, done fraction)  -- phase 2 fraction is computed from translated methods
-PHASES = {"0": (10, 1.0), "1": (20, 0.95), "prep": (10, 1.0), "2": (35, None), "3": (10, 0.9), "4": (2, 1.0), "5": (13, 0.7)}
+PHASES = {"0": (10, 1.0), "1": (20, 0.95), "prep": (10, 1.0), "2": (35, None), "3": (10, 0.95), "4": (2, 1.0), "5": (13, 0.9)}
 jobs = json.load(open(os.path.join(ROOT, "_recon", "methods_all.json"), encoding="utf-8"))
 per_file = {}
 for j in jobs:
@@ -47,7 +47,7 @@ status = (f"## Status: overall about {overall:.0f}% · scripts {files_done} / {l
 p = os.path.join(ROOT, "README.md")
 s = open(p, encoding="utf-8").read()
 s = re.sub(r"^## Status.*$", status, s, count=1, flags=re.M)
-s = re.sub(r"^\| 2\. Code \|.*$", f"| 2. Code | Translate every empty method back into real C# | in progress: {files_done}/{len(per_file)} files, "
+s = re.sub(r"^\| 2\. Code \|.*$", f"| 2. Code | Translate every empty method back into real C# | translated: {files_done}/{len(per_file)} files, "
            f"{meth_done:,}/{meth_total:,} game methods; SDK stub assemblies {sdk_done:,}/{SDK_TOTAL:,} methods ({100*p2:.0f}% overall) |", s, count=1, flags=re.M)
 open(p, "w", encoding="utf-8").write(s)
 print(status)

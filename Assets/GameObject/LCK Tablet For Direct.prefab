@@ -23263,49 +23263,49 @@ MonoBehaviour:
   _notificationsInitializer:
   - Name: VideoSaved
     Type: 0
-    prefab: {fileID: 1709254077376921, guid: 099578a5215cc6244a0ebe24feb15d50, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 099578a5215cc6244a0ebe24feb15d50, type: 3}
   - Name: PhotoSaved
     Type: 1
-    prefab: {fileID: 1709254077376921, guid: 836715d1efb114a4686b64790c235631, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 836715d1efb114a4686b64790c235631, type: 3}
   - Name: EnterStreamCode
     Type: 2
-    prefab: {fileID: 1709254077376921, guid: 588005e8a8e8cd144ad5fe20b3da5f80, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 588005e8a8e8cd144ad5fe20b3da5f80, type: 3}
   - Name: ConfigureStream
     Type: 3
-    prefab: {fileID: 1709254077376921, guid: d9582e324e2c67b4299349fb2273bc1d, type: 2}
+    prefab: {fileID: 1709254077376921, guid: d9582e324e2c67b4299349fb2273bc1d, type: 3}
   - Name: InternalError
     Type: 4
-    prefab: {fileID: 1709254077376921, guid: 582b67d36ac3c4f47b31ab6a110a260c, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 582b67d36ac3c4f47b31ab6a110a260c, type: 3}
   - Name: MissingTrackingId
     Type: 5
-    prefab: {fileID: 1709254077376921, guid: 22a8ed78317f1234d9a07e5a8ff8a4b1, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 22a8ed78317f1234d9a07e5a8ff8a4b1, type: 3}
   - Name: InvalidTrackingId
     Type: 6
-    prefab: {fileID: 1709254077376921, guid: 8e58d066e644e8546af571440ac5989d, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 8e58d066e644e8546af571440ac5989d, type: 3}
   - Name: InvalidArgument
     Type: 7
-    prefab: {fileID: 1709254077376921, guid: f36c21c44cca6b449a8a34fa5d3cc023, type: 2}
+    prefab: {fileID: 1709254077376921, guid: f36c21c44cca6b449a8a34fa5d3cc023, type: 3}
   - Name: UnknownStreamingError
     Type: 8
-    prefab: {fileID: 1709254077376921, guid: 4d5d52a4c75bd284bb3dfc5585657bd2, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 4d5d52a4c75bd284bb3dfc5585657bd2, type: 3}
   - Name: ServiceUnavailable
     Type: 9
-    prefab: {fileID: 1709254077376921, guid: bb21d3e7a24b36d44a4788fccb9dca7f, type: 2}
+    prefab: {fileID: 1709254077376921, guid: bb21d3e7a24b36d44a4788fccb9dca7f, type: 3}
   - Name: RateLimiterBackoff
     Type: 10
-    prefab: {fileID: 1709254077376921, guid: 54231238208257d44b46c30ea1982042, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 54231238208257d44b46c30ea1982042, type: 3}
   - Name: EchoInfo
     Type: 11
-    prefab: {fileID: 1709254077376921, guid: 66d5f450c540e704da43950c9fcadfaf, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 66d5f450c540e704da43950c9fcadfaf, type: 3}
   - Name: EchoLowStorage
     Type: 12
-    prefab: {fileID: 1709254077376921, guid: 4bd9033d000cab4489543c15a3f58125, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 4bd9033d000cab4489543c15a3f58125, type: 3}
   - Name: EchoError
     Type: 13
-    prefab: {fileID: 1709254077376921, guid: 2bc15d44b97751c4baf88fbf73157c25, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 2bc15d44b97751c4baf88fbf73157c25, type: 3}
   - Name: HeadsetView
     Type: 14
-    prefab: {fileID: 1709254077376921, guid: 66adfd822433ec24c8a6696af1c935ba, type: 2}
+    prefab: {fileID: 1709254077376921, guid: 66adfd822433ec24c8a6696af1c935ba, type: 3}
   _notificationShowDuration: 3
   _notificationsTransform: {fileID: 224466628476471728}
   _onScreenUIController: {fileID: 114100419979170874}

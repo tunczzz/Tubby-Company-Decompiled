@@ -47,10 +47,10 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   CarPrefabs:
-  - {fileID: 1709254077376921, guid: d8e7dba1bf8895b46a11574eb11746b7, type: 2}
-  - {fileID: 1709254077376921, guid: b4bf5af01ebd02a4dbfcb3092db80a3d, type: 2}
-  - {fileID: 1709254077376921, guid: 7e1c19f860f85a54bae8f940a7b7821c, type: 2}
-  - {fileID: 1709254077376921, guid: e1a8e6d7ad4f0f94796be798972ba128, type: 2}
+  - {fileID: 1709254077376921, guid: d8e7dba1bf8895b46a11574eb11746b7, type: 3}
+  - {fileID: 1709254077376921, guid: b4bf5af01ebd02a4dbfcb3092db80a3d, type: 3}
+  - {fileID: 1709254077376921, guid: 7e1c19f860f85a54bae8f940a7b7821c, type: 3}
+  - {fileID: 1709254077376921, guid: e1a8e6d7ad4f0f94796be798972ba128, type: 3}
   MaximumSpeed: 20
   Drag: 5
 --- !u!114 &114618682377417806

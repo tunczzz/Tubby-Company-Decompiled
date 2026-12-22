@@ -969,7 +969,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   Health: 1
-  playerUiPrefab: {fileID: 1709254077376921, guid: b525365f90f28af4cac60bd8d7038c5c, type: 2}
+  playerUiPrefab: {fileID: 1709254077376921, guid: b525365f90f28af4cac60bd8d7038c5c, type: 3}
   beams: {fileID: 1587397909062814}
 --- !u!114 &114436073260064126
 MonoBehaviour:

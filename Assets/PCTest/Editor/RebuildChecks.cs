@@ -273,7 +273,7 @@ namespace TubbyPCTest
                 EditorSettings.enterPlayModeOptions = optionsFlagsWere;
                 EditorSettings.enterPlayModeOptionsEnabled = optionsWere;
                 EditorApplication.update -= Tick;
-                File.WriteAllText(Path.Combine(OutDir, "play_scenes" + System.Environment.GetEnvironmentVariable("PLAY_SCENE") + ".txt"), playLog.ToString());
+                File.WriteAllText(Path.Combine(OutDir, "play_scenes" + System.Environment.GetEnvironmentVariable("PLAY_SCENE") + ".txt"), playLog.ToString().Replace(Path.GetDirectoryName(Application.dataPath).Replace((char)92, (char)47) + "/", ""));
                 EditorApplication.Exit(0);
                 return;
             }
@@ -312,7 +312,7 @@ namespace TubbyPCTest
             playLog.AppendLine($"    offline room: {Photon.Pun.PhotonNetwork.InRoom}, frames {Time.frameCount}, local body {(GrahamVR.Company.GrahamVRLocalPlayer.Body != null)}, lightmaps {LightmapSettings.lightmaps.Length}, renderers with a lightmap {Object.FindObjectsByType<MeshRenderer>(FindObjectsSortMode.None).Count(r => r.lightmapIndex >= 0 && r.lightmapIndex < 65534)}, _Volume0 {(Shader.GetGlobalTexture("_Volume0") != null)}");
             foreach (LegStats l in legs.Values)
                 playLog.AppendLine($"    legs {l.name}: head moved {l.bodyPath:F2} m, left foot {l.leftPath:F2} m, right {l.rightPath:F2} m; planted frames L {l.leftPlanted}/{l.samples} R {l.rightPlanted}/{l.samples}; foot height L {l.leftMin:F2}..{l.leftMax:F2} R {l.rightMin:F2}..{l.rightMax:F2}; widest stance {l.maxGap:F2} m");
-            File.WriteAllText(Path.Combine(OutDir, "play_scenes" + System.Environment.GetEnvironmentVariable("PLAY_SCENE") + ".txt"), playLog.ToString());
+            File.WriteAllText(Path.Combine(OutDir, "play_scenes" + System.Environment.GetEnvironmentVariable("PLAY_SCENE") + ".txt"), playLog.ToString().Replace(Path.GetDirectoryName(Application.dataPath).Replace((char)92, (char)47) + "/", ""));
             Photon.Pun.PhotonNetwork.OfflineMode = false;
             EditorApplication.ExitPlaymode();
             current = null;
