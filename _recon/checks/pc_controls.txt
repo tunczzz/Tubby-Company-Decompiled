@@ -1,0 +1,32 @@
+Assets/TUBBY_PROJECT/Scenes/Main Scene.unity: offline room True, cursor Locked
+    PASS  W forward
+    PASS  S back
+    PASS  A left
+    PASS  D right
+    PASS  Space jump
+    PASS  Mouse look
+    PASS  Left mouse = right trigger
+    PASS  Right mouse = right grip
+    PASS  Q = left grip
+    PASS  E = left trigger
+    PASS  R = A button
+    PASS  F = B button
+    PASS  1 = X button
+    PASS  2 = Y button
+    PASS  Released
+Assets/TUBBY_PROJECT/Scenes/BTM.unity: offline room True, cursor Locked
+    PASS  W forward
+    PASS  S back
+    PASS  A left
+    PASS  D right
+    PASS  Space jump
+    PASS  Mouse look
+    PASS  Left mouse = right trigger
+    PASS  Right mouse = right grip
+    PASS  Q = left grip
+    PASS  E = left trigger
+    PASS  R = A button
+    PASS  F = B button
+    PASS  1 = X button
+    PASS  2 = Y button
+    PASS  Released

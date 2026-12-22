@@ -190,7 +190,7 @@ namespace TubbyPCTest
             public int leftPlanted, rightPlanted, samples;
         }
 
-        private static void GoOffline(Scene scene)
+        internal static void GoOffline(Scene scene)
         {
             foreach (var c in Object.FindObjectsByType<GrahamVR.Networking.GrahamVRSecureLogin>(FindObjectsInactive.Include, FindObjectsSortMode.None))
                 c.enabled = false;

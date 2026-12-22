@@ -111,3 +111,7 @@ and translated in batches g01-g02. Game scripts have 6 such generic methods; to 
 - 2026-12-22 installed as source: LIV (5 assemblies), NativeGallery fork, Photon Voice demos, Bakery (3), OPS: 623 references in 41 files remapped,
   0 left on stub GUIDs. The `Assets/RebuildSupport` Bakery stand-ins and `__Generated.dll` moved to `_backup/*_rebuild_support_bakery`: the
   translated Bakery runtime (ftLightmapsStorage, BakeryVolume) is `[ExecuteInEditMode]` and does the same work itself.
+- 2026-12-22 lightmaps: 95 references had `type: 2` where the target is an imported file (needs `type: 3`), so no baked lightmap loaded. Fixed by `_tools/check_ref_types.py --fix`.
+- 2026-12-22 post processing: the exported compute shaders in `Assets/ComputeShader` are compiled Quest binaries the PC editor cannot run
+  (`Lut3DBaker` logged an error every frame). `PostProcessResources.asset` now uses the same shaders from com.unity.postprocessing 3.5.4.
+- 2026-12-22 PC controls are tested by simulated input in the open editor (`PCControlsCheck.cs`), offline.

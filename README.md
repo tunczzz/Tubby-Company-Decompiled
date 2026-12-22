@@ -7,7 +7,7 @@ A work-in-progress rebuild of the **TubbyVR** Quest game (IL2CPP APK) into an ed
 - **Platform:** Meta Quest (Android arm64), IL2CPP
 - **Scenes:** `Loading`, `Main Scene`, `BTM` (in `Assets/TUBBY_PROJECT/Scenes`)
 
-## Status: overall about 97% · scripts 309 / 309 files (5,013 / 5,013 methods) translated · SDK stubs 8,775 / 8,775 methods
+## Status: overall about 99% · scripts 309 / 309 files (5,013 / 5,013 methods) translated · SDK stubs 8,775 / 8,775 methods
 
 | Phase | What it covers | Status |
 |---|---|---|
@@ -17,7 +17,7 @@ A work-in-progress rebuild of the **TubbyVR** Quest game (IL2CPP APK) into an ed
 | 2. Code | Translate every empty method back into real C# | translated: 309/309 files, 5,013/5,013 game methods; SDK stub assemblies 8,775/8,775 methods (100% overall) |
 | 3. Shaders | Rebuild the game's custom shaders from the compiled programs | done: 35/35 rebuilt, all 78 compile; visual check pending |
 | 4. Backend | Service ids left exactly as shipped (not published here) | done |
-| 5. Play mode | Every scene loads in Play mode, PC test controls, final report | all 3 scenes play offline with working lightmaps and walking legs; PC controls and online play still need a hands-on check |
+| 5. Play mode | Every scene loads in Play mode, PC test controls, final report | done offline: all 3 scenes play, lightmaps and legs work, PC controls 30/30; online play and headset untested |
 
 The project **compiles in Unity with 0 errors**, with every game method translated back to C#.
 

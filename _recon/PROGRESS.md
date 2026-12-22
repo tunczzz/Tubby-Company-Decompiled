@@ -1,6 +1,6 @@
 # Progress
 
-## Phase 0: identify (in progress)
+## Phase 0: identify (done)
 | Item | Result | Source |
 |---|---|---|
 | Unity version | 6000.0.77f1 (88f89d0d8b31) | static: libunity.so strings, bundle header |
@@ -103,8 +103,8 @@ TubbyVR (Unity 6000.0.77f1, IL2CPP, Quest arm64, Built-in RP, Linear) is rebuilt
 | Every method stub translated | done: 309/309 game files, 5,013/5,013 methods | `_tools/stub_audit.py`: 0 empty bodies where the binary has code |
 | Project compiles with 0 errors | done | Unity 6000.0.77f1 batch compile, 0 `error CS` |
 | Assets fixed | done | lightmaps (40), Bakery volumes (6), audio quality, colour space; 0 duplicate anchors |
-| Lightmaps fixed | done | decoded from RGBM/ASTC, GUIDs kept; **not compared visually** |
-| Shaders fixed | done: 35/35 custom shaders rebuilt | Unity compiles all 78 shaders with 0 errors; **not compared visually** |
+| Lightmaps fixed | done | decoded from RGBM/ASTC, GUIDs kept; rendered on spheres and in the scenes 2026-12-22, none broken; no side-by-side with the shipped game |
+| Shaders fixed | done: 35/35 custom shaders rebuilt | Unity compiles all 78 shaders with 0 errors; rendered on spheres and in the scenes 2026-12-22, none broken; no side-by-side with the shipped game |
 | Real SDK packages | done where installable | 6,698 script references remapped, 0 unresolved |
 | Every scene loads in Play mode | done (batch mode) | Loading, Main Scene, BTM each play 8 s; only Photon-stub errors; **not re-run since Photon became real code** |
 | PC test controls | added | **not tried hands-on**: batch mode has no keyboard or mouse |
@@ -177,8 +177,14 @@ None since 2026-12-22. Photon, LIV, Bakery, Final IK, Smooth Sync, NativeGallery
   - Legs: over an 8.1 m scripted walk each foot travelled 7.3-9.1 m, lifted about 0.1 m and was planted 63-80% of the time.
   - Remaining errors: `lck_core` (LIV camera) and `opus_egpv` (voice) are Quest-only native libraries with no PC version, so recording
     and voice cannot run in the PC editor. BTM also logs "Cannot send messages when not connected" 4 times before the test goes offline.
-- **NOT verified:** PC controls used by hand (the test moves the player by script), online rooms, voice, login, purchases, LIV recording,
-  anything on a headset, and a side-by-side look against the shipped game.
+- **PC controls:** every key and mouse button tested with a simulated keyboard and mouse in Main Scene and BTM, 30/30 pass
+  (`_recon/checks/pc_controls.txt`, menu "Tubby Rebuild/Test PC Controls (offline)"). Not covered: Tab, F8, scroll and aiming at in-game buttons.
+- **Shaders:** 43 compile with 0 errors (the 78 counted earlier included package copies since removed). 91 materials rendered, none pink.
+  Empty by design: Gore Regrow and Monster Blood Soak (draw only where the scripts set a wound), ScreenFade (alpha 0).
+- **Post processing:** exported Quest compute shaders replaced by the package's own; the per-frame `Lut3DBaker` error is gone.
+- **Backend ids:** unchanged; listed in `_recon/BACKEND.md` (local only, git-ignored; `REDACTED` in the pushed files). Decisions: `_recon/DECISIONS.md`.
+- **NOT verified (needs live servers, a headset or a person):** online rooms, voice, login, purchases, LIV recording, anything on a headset,
+  and a side-by-side look against the shipped game.
 - Rerun one scene: `PLAY_SCENE=BTM python -I _tools/run_unity.py play -executeMethod TubbyPCTest.RebuildChecks.PlayAllScenes`
 
 ### `RECON:` notes in the translated SDKs (27)

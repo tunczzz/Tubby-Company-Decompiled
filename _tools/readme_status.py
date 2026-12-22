@@ -4,7 +4,7 @@ update them when a phase moves. usage: python -I _tools/readme_status.py"""
 import json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # phase: (weight %, done fraction)  -- phase 2 fraction is computed from translated methods
-PHASES = {"0": (10, 1.0), "1": (20, 0.95), "prep": (10, 1.0), "2": (35, None), "3": (10, 0.95), "4": (2, 1.0), "5": (13, 0.9)}
+PHASES = {"0": (10, 1.0), "1": (20, 0.97), "prep": (10, 1.0), "2": (35, None), "3": (10, 1.0), "4": (2, 1.0), "5": (13, 0.95)}
 jobs = json.load(open(os.path.join(ROOT, "_recon", "methods_all.json"), encoding="utf-8"))
 per_file = {}
 for j in jobs:
