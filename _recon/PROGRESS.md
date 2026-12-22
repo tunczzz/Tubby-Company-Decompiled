@@ -127,7 +127,7 @@ None since 2026-12-22. Photon, LIV, Bakery, Final IK, Smooth Sync, NativeGallery
 (see the 2026-12-22 section). They are not in git because they are paid or separately licensed.
 
 ## Known issues
-- 3 components with no script (`XR Origin` in Loading and BTM, `LCK Tablet For Direct.prefab`): already empty in AssetRipper's export.
+- 3 components with no script (`XR Origin` in Loading and BTM, `LCK Tablet For Direct.prefab`): already empty in the shipped APK itself (level0 1909, level2 13648, sharedassets1 2006; checked with UnityPy 2026-12-22).
 - An editor-only XR Management settings upgrade message appears when BTM plays.
 - Shader approximations listed in DECISIONS.md (Phase 3): fallbacks dropped, Ice has no ForwardAdd, Tubby Fur has no realtime
   shadow or vertex-light base variants, and water reads an unfilled `_CameraOpaqueTexture` (as shipped).
@@ -182,6 +182,7 @@ None since 2026-12-22. Photon, LIV, Bakery, Final IK, Smooth Sync, NativeGallery
 - **Shaders:** 43 compile with 0 errors (the 78 counted earlier included package copies since removed). 91 materials rendered, none pink.
   Empty by design: Gore Regrow and Monster Blood Soak (draw only where the scripts set a wound), ScreenFade (alpha 0).
 - **Post processing:** exported Quest compute shaders replaced by the package's own; the per-frame `Lut3DBaker` error is gone.
+- **Generic game methods:** the last 6 compared with the shipped machine code, all match.
 - **Backend ids:** unchanged; listed in `_recon/BACKEND.md` (local only, git-ignored; `REDACTED` in the pushed files). Decisions: `_recon/DECISIONS.md`.
 - **NOT verified (needs live servers, a headset or a person):** online rooms, voice, login, purchases, LIV recording, anything on a headset,
   and a side-by-side look against the shipped game.

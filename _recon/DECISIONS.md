@@ -104,7 +104,7 @@ Input System 1.19, Photon3Unity3D 4.1.8.23, Newtonsoft.Json 13.
 `dump.cs` prints `RVA: -1` for methods of generic types and lists their instantiations separately, so `dll_src.py methods` never queued them.
 481 generic methods affected (Photon `NonAllocDictionary`, `Pool`, voice pools and framers, LCK `Result<T>` and others). They were counted
 as done with Photon although their bodies were stubs. Decompiled from one concrete instantiation each (`_recon/pseudo/_generic/<Assembly>/`)
-and translated in batches g01-g02. Game scripts have 6 such generic methods; to be checked.
+and translated in batches g01-g02. Game scripts have 6 such generic methods; checked 2026-12-22, all match.
 - LckLivHubButton.PRODUCTION_APPID kept: LIV's public store listing id, not one of this game's backend ids.
 - Compile checkers (`cc.py`, `dll_src.py cc`) could print "0 errors" when csc failed to start (missing reference, `error CS0006` without a path).
   Fixed: exit code and path-less errors count, vanished editor references are dropped. All assemblies re-checked afterwards: 0 errors, DLLs produced.
