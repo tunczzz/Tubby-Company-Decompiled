@@ -15,7 +15,7 @@ A work-in-progress rebuild of the **TubbyVR** Quest game (IL2CPP APK) into an ed
 | 1. Assets | Export with AssetRipper, fix lightmaps, light volumes, audio, colour space, real SDK packages | done |
 | Prep | Type dump and IDA pseudocode for all 5,015 game methods | done |
 | 2. Code | Translate every empty method back into real C# | done: 309/309 files, 5,013/5,013 game methods; SDK stub assemblies 8,775/8,775 methods (100% overall) |
-| 3. Shaders | Rebuild the game's custom shaders from the compiled programs | done: 35/35 rebuilt, all 78 compile; visual check pending |
+| 3. Shaders | Rebuild the game's custom shaders from the compiled programs | done: 35/35 rebuilt, all compile, none broken in test renders; not compared side by side with the shipped game |
 | 4. Backend | Service ids left exactly as shipped (not published here) | done |
 | 5. Play mode | Every scene loads in Play mode, PC test controls, final report | done offline: all 3 scenes play, lightmaps and legs work, PC controls 30/30; online play and headset untested |
 
